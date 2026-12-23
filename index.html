@@ -1007,7 +1007,7 @@
   </style>
 </head>
 <body>
-  <script>(function(){try{if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark-theme');}}catch(e){}})();</script>
+  <script>(function(){try{if(localStorage.getItem('dieticia-theme')==='dark'){document.body.classList.add('dark-theme');}}catch(e){}})();</script>
 
   <!-- Cabecera de navegación limpia -->
   <header class="site-header">
@@ -1320,18 +1320,23 @@
       if (themeColorMeta) themeColorMeta.content = isDark ? '#161716' : '#FAFAF7';
     }
 
-    let initialTheme = 'light';
-    try {
-      initialTheme = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
-    } catch {
-      initialTheme = document.body.classList.contains('dark-theme') ? 'dark' : 'light';
+    const THEME_KEY = 'dieticia-theme';
+
+    function getSavedTheme() {
+      try {
+        return localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light';
+      } catch {
+        return document.body.classList.contains('dark-theme') ? 'dark' : 'light';
+      }
     }
-    applyTheme(initialTheme);
+
+    applyTheme(getSavedTheme());
 
     themeToggle.addEventListener('click', () => {
       const nextTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
       try {
-        localStorage.setItem('theme', nextTheme);
+        localStorage.setItem(THEME_KEY, nextTheme);
+        localStorage.setItem('pref-theme', nextTheme);
       } catch {
         // Ignorar restricciones de almacenamiento
       }
@@ -1339,9 +1344,13 @@
     });
 
     window.addEventListener('storage', (e) => {
-      if (e.key === 'theme') {
+      if (e.key === THEME_KEY) {
         applyTheme(e.newValue === 'dark' ? 'dark' : 'light');
       }
+    });
+
+    window.addEventListener('pageshow', () => {
+      applyTheme(getSavedTheme());
     });
 
     // Gestión limpia de fallback para la foto de Leticia y el logotipo

@@ -1,5 +1,7 @@
 /* Coherencia visual con la portada neutra y cálida de dieticia.com */
-:root {
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
   --theme: #FAFAF7;
   --entry: #FFFFFF;
   --primary: #1F2328;
@@ -26,6 +28,7 @@
 }
 
 :root[data-theme="dark"] {
+  color-scheme: dark;
   --theme: #161716;
   --entry: #1F211F;
   --primary: #F2F1ED;
@@ -151,6 +154,10 @@ button#theme-toggle.theme-toggle {
   background: var(--entry);
   color: var(--secondary);
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+button#theme-toggle.theme-toggle svg {
+  pointer-events: none;
 }
 
 button#theme-toggle.theme-toggle:hover {

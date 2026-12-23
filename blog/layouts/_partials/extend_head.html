@@ -3,19 +3,13 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <script>
   (function () {
+    var active = "light";
     try {
-      var shared = localStorage.getItem("theme");
-      var pref = localStorage.getItem("pref-theme");
-      var active = shared || pref || "light";
-      if (active === "dark") {
-        document.documentElement.dataset.theme = "dark";
-        localStorage.setItem("pref-theme", "dark");
-      } else {
-        document.documentElement.dataset.theme = "light";
-        localStorage.setItem("pref-theme", "light");
-      }
-      var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.content = active === "dark" ? "#161716" : "#FAFAF7";
+      active = localStorage.getItem("dieticia-theme") === "dark" ? "dark" : "light";
+      localStorage.setItem("pref-theme", active);
     } catch (e) {}
+    document.documentElement.dataset.theme = active;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = active === "dark" ? "#161716" : "#FAFAF7";
   })();
 </script>
