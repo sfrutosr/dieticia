@@ -6,7 +6,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#FCFBF8">
   <title>Leticia Medialdea · Dieticia — Nutrición, Seguridad Alimentaria y Blog</title>
-  <meta name="description" content="Leticia Medialdea, Dietista-Nutricionista con más de 20 años de experiencia en nutrición, restauración colectiva, gestión de dietas especiales, alérgenos y seguridad alimentaria. Artículos y divulgación en el blog de Dieticia.">
+  <meta name="description" content="Leticia Medialdea: más de veinte años conviviendo con la nutrición, la seguridad alimentaria y las cocinas colectivas. Un cuaderno abierto con criterio, calma y artículos útiles sobre cómo comemos.">
   <link rel="canonical" href="https://dieticia.com/">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
@@ -17,7 +17,7 @@
   <meta property="og:site_name" content="dieticia.com">
   <meta property="og:url" content="https://dieticia.com/">
   <meta property="og:title" content="Leticia Medialdea · Dieticia — Nutrición, Seguridad Alimentaria y Blog">
-  <meta property="og:description" content="Más de 20 años de experiencia en nutrición, restauración colectiva, gestión de alérgenos y seguridad alimentaria. Trayectoria profesional y artículos en el blog.">
+  <meta property="og:description" content="Más de veinte años conviviendo con la nutrición, la seguridad alimentaria y la realidad de las cocinas colectivas. Divulgación clara y artículos en el blog de Dieticia.">
   <meta property="og:image" content="https://dieticia.com/logo.jpg">
 
   <!-- X (Twitter) -->
@@ -25,7 +25,7 @@
   <meta name="twitter:site" content="@dieticiaonline">
   <meta name="twitter:creator" content="@dieticiaonline">
   <meta name="twitter:title" content="Leticia Medialdea · Dieticia — Nutrición, Seguridad Alimentaria y Blog">
-  <meta name="twitter:description" content="Más de 20 años de experiencia en nutrición, restauración colectiva, gestión de alérgenos y seguridad alimentaria. Trayectoria profesional y artículos en el blog.">
+  <meta name="twitter:description" content="Más de veinte años conviviendo con la nutrición, la seguridad alimentaria y la realidad de las cocinas colectivas. Divulgación clara y artículos en el blog de Dieticia.">
   <meta name="twitter:image" content="https://dieticia.com/logo.jpg">
 
   <!-- Google Fonts: Fraunces (títulos editoriales) + DM Sans (cuerpo limpio) -->
@@ -264,9 +264,10 @@
       transform: translateY(-2px);
     }
 
-    /* Hero cercano y profesional */
+    /* Hero cercano y con personalidad */
     .hero {
       padding: 68px 0 64px;
+      scroll-margin-top: 84px;
     }
 
     .hero-grid {
@@ -309,7 +310,7 @@
 
     .hero-lead {
       font-size: 1.13rem;
-      line-height: 1.7;
+      line-height: 1.72;
       color: var(--ink-secondary);
       max-width: 575px;
       margin-bottom: 32px;
@@ -444,7 +445,7 @@
       color: var(--butter-ink);
     }
 
-    /* Sección protagonista: El blog de Dieticia (justo tras el hero) */
+    /* Bloque protagonista: El blog de Dieticia */
     .blog-section {
       padding: 8px 0 76px;
     }
@@ -476,9 +477,9 @@
 
     .blog-text {
       font-size: 1.07rem;
-      line-height: 1.7;
+      line-height: 1.72;
       color: var(--ink-secondary);
-      max-width: 540px;
+      max-width: 545px;
       margin-bottom: 28px;
     }
 
@@ -522,23 +523,24 @@
       stroke-linejoin: round;
     }
 
-    /* Sección Formación y especialidades */
-    .specialties-section {
+    /* Sección Lo que me define (#enfoque) */
+    .define-section {
       padding: 16px 0 84px;
+      scroll-margin-top: 84px;
     }
 
-    .specialties-header {
+    .define-header {
       max-width: 680px;
       margin-bottom: 38px;
     }
 
-    .specialties-grid {
+    .define-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
 
-    .specialty-card {
+    .define-card {
       background-color: var(--surface-white);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-card);
@@ -549,13 +551,13 @@
       transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
     }
 
-    .specialty-card:hover {
+    .define-card:hover {
       transform: translateY(-3px);
       box-shadow: var(--shadow-hover);
       border-color: var(--border-green-soft);
     }
 
-    .specialty-icon {
+    .define-icon {
       width: 56px;
       height: 56px;
       border-radius: 50%;
@@ -565,7 +567,7 @@
       margin-bottom: 22px;
     }
 
-    .specialty-icon svg {
+    .define-icon svg {
       width: 25px;
       height: 25px;
       fill: none;
@@ -575,7 +577,7 @@
       stroke-linejoin: round;
     }
 
-    .specialty-title {
+    .define-title {
       font-family: var(--font-display);
       font-size: 1.3rem;
       font-weight: 600;
@@ -584,122 +586,81 @@
       margin-bottom: 12px;
     }
 
-    .specialty-desc {
+    .define-desc {
       font-size: 0.98rem;
-      line-height: 1.66;
+      line-height: 1.68;
       color: var(--ink-secondary);
     }
 
-    /* Sección Trayectoria profesional (banda #F4F6EE con línea de tiempo vertical) */
-    .trajectory-band {
+    /* Sección Cualidades y forma de entender la nutrición (banda crema #F4F6EE, grid 2x2) */
+    .qualities-band {
       background-color: var(--bg-cream);
       padding: 84px 0;
       border-top: 1px solid var(--border-soft);
       border-bottom: 1px solid var(--border-soft);
     }
 
-    .trajectory-header {
+    .qualities-header {
       max-width: 680px;
-      margin-bottom: 44px;
+      margin-bottom: 40px;
     }
 
-    .timeline {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-      padding-left: 34px;
+    .qualities-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
     }
 
-    .timeline::before {
-      content: "";
-      position: absolute;
-      left: 9px;
-      top: 14px;
-      bottom: 14px;
-      width: 2px;
-      background-color: var(--border-green-soft);
-    }
-
-    .timeline-item {
-      position: relative;
+    .quality-card {
       background-color: var(--surface-white);
       border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      padding: 26px 28px;
+      border-radius: var(--radius-card);
+      padding: 28px;
       box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
-    .timeline-item:hover {
+    .quality-card:hover {
       transform: translateY(-2px);
       box-shadow: var(--shadow-hover);
       border-color: var(--border-green-soft);
     }
 
-    .timeline-item::before {
-      content: "";
-      position: absolute;
-      left: -31px;
-      top: 30px;
-      width: 14px;
-      height: 14px;
+    .quality-badge {
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
-      background-color: var(--surface-white);
-      border: 3px solid var(--green-primary);
-      box-shadow: 0 0 0 4px var(--bg-cream);
-    }
-
-    .timeline-item.is-current::before {
-      background-color: var(--green-primary);
-    }
-
-    .timeline-top {
       display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px 20px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
-    }
-
-    .timeline-company {
-      font-family: var(--font-display);
-      font-size: 1.22rem;
-      font-weight: 700;
-      line-height: 1.25;
-      color: var(--ink-primary);
-    }
-
-    .timeline-role {
-      font-size: 0.96rem;
-      font-weight: 600;
-      color: var(--green-deep);
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
       margin-top: 2px;
     }
 
-    .timeline-meta {
-      display: inline-flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 0.84rem;
+    .quality-badge svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .quality-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
       font-weight: 600;
-      color: var(--ink-secondary);
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      background-color: var(--bg-cream);
-      border: 1px solid var(--border-soft);
+      line-height: 1.25;
+      color: var(--ink-primary);
+      margin-bottom: 8px;
     }
 
-    .timeline-item.is-current .timeline-meta {
-      background-color: var(--pastel-sage);
-      border-color: var(--border-green-soft);
-      color: var(--green-deep);
-    }
-
-    .timeline-desc {
-      font-size: 0.97rem;
+    .quality-desc {
+      font-size: 0.98rem;
       line-height: 1.66;
       color: var(--ink-secondary);
     }
@@ -707,6 +668,7 @@
     /* Sección Redes y contacto */
     .contact-section {
       padding: 80px 0 84px;
+      scroll-margin-top: 84px;
     }
 
     .contact-box {
@@ -853,7 +815,8 @@
         padding: 36px 28px;
         gap: 28px;
       }
-      .specialties-grid {
+      .define-grid,
+      .qualities-grid {
         grid-template-columns: 1fr;
       }
       .contact-box {
@@ -892,29 +855,15 @@
       .blog-section {
         padding: 6px 0 54px;
       }
-      .specialties-section {
+      .define-section {
         padding: 10px 0 60px;
       }
-      .specialty-card {
-        padding: 26px 22px;
+      .define-card,
+      .quality-card {
+        padding: 24px 22px;
       }
-      .trajectory-band {
+      .qualities-band {
         padding: 60px 0;
-      }
-      .timeline {
-        padding-left: 24px;
-      }
-      .timeline::before {
-        left: 6px;
-      }
-      .timeline-item {
-        padding: 22px 20px;
-      }
-      .timeline-item::before {
-        left: -24px;
-        top: 26px;
-        width: 12px;
-        height: 12px;
       }
       .contact-section {
         padding: 56px 0 60px;
@@ -958,7 +907,7 @@
       <nav class="site-nav" aria-label="Navegación principal">
         <ul class="nav-links">
           <li><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
-          <li><a class="nav-link" href="#trayectoria">Trayectoria</a></li>
+          <li><a class="nav-link" href="#enfoque">Enfoque</a></li>
           <li><a class="nav-link-blog" href="./blog/">Blog</a></li>
           <li><a class="nav-link" href="#contacto">Contacto</a></li>
         </ul>
@@ -967,19 +916,19 @@
   </header>
 
   <main>
-    <!-- Hero cercano y profesional -->
-    <section class="hero">
+    <!-- Hero cercano y con personalidad -->
+    <section class="hero" id="sobre-mi">
       <div class="wrap hero-grid">
         <div>
           <div class="hero-pill">
             <span class="hero-pill-dot" aria-hidden="true"></span>
-            <span>Dietista-Nutricionista · Seguridad Alimentaria</span>
+            <span>Nutrición · Seguridad Alimentaria · Divulgación</span>
           </div>
           <h1>Leticia Medialdea</h1>
-          <p class="hero-lead">Más de 20 años de experiencia en nutrición, restauración colectiva, gestión de alérgenos y seguridad alimentaria. Aquí comparto mi recorrido profesional y mis artículos en el blog.</p>
+          <p class="hero-lead">Más de veinte años conviviendo con la nutrición, la seguridad alimentaria y la realidad de las cocinas colectivas. Este espacio es mi cuaderno abierto para compartir criterio, calma y artículos útiles sobre cómo comemos.</p>
           <div class="hero-actions">
             <a class="btn-primary" href="./blog/">Leer el blog →</a>
-            <a class="btn-secondary" href="#trayectoria">Ver trayectoria</a>
+            <a class="btn-secondary" href="#enfoque">Conóceme</a>
           </div>
         </div>
 
@@ -990,21 +939,21 @@
               <div class="portrait-fallback" aria-hidden="true">
                 <span class="portrait-initials">LM</span>
               </div>
-              <img class="portrait-img" id="portraitImg" src="leticia.jpg" alt="Leticia Medialdea, Dietista-Nutricionista" width="840" height="886" decoding="async" fetchpriority="high">
+              <img class="portrait-img" id="portraitImg" src="leticia.jpg" alt="Leticia Medialdea" width="840" height="886" decoding="async" fetchpriority="high">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sección protagonista: El blog de Dieticia -->
+    <!-- Bloque protagonista: El blog de Dieticia -->
     <section class="blog-section" aria-labelledby="blog-titulo">
       <div class="wrap">
         <div class="blog-banner">
           <div>
             <span class="blog-kicker">El corazón de dieticia.com</span>
             <h2 class="section-title" id="blog-titulo">El blog de Dieticia</h2>
-            <p class="blog-text">Artículos, divulgación y reflexiones sobre alimentación, seguridad alimentaria y hábitos saludables.</p>
+            <p class="blog-text">Donde viven los artículos: divulgación clara, seguridad alimentaria explicada sin tecnicismos y reflexiones para tomar mejores decisiones en la mesa.</p>
             <a class="btn-primary" href="./blog/">Ir a los artículos →</a>
           </div>
 
@@ -1016,7 +965,7 @@
                   <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
                 </svg>
               </span>
-              <span>Artículos de educación nutricional</span>
+              <span>Divulgación clara y con calma</span>
             </div>
             <div class="blog-topic">
               <span class="blog-topic-dot icon-peach">
@@ -1025,7 +974,7 @@
                   <path d="M9 12l2 2 4-4"/>
                 </svg>
               </span>
-              <span>Seguridad alimentaria y alérgenos</span>
+              <span>Seguridad alimentaria sin tecnicismos</span>
             </div>
             <div class="blog-topic">
               <span class="blog-topic-dot icon-butter">
@@ -1034,36 +983,36 @@
                   <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
                 </svg>
               </span>
-              <span>Hábitos saludables en el día a día</span>
+              <span>Mejores decisiones en la mesa</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Formación y especialidades -->
-    <section class="specialties-section" id="sobre-mi" aria-labelledby="sobre-mi-titulo">
+    <!-- Lo que me define (#enfoque) -->
+    <section class="define-section" id="enfoque" aria-labelledby="enfoque-titulo">
       <div class="wrap">
-        <div class="specialties-header">
-          <span class="section-eyebrow">Sobre mí</span>
-          <h2 class="section-title" id="sobre-mi-titulo">Formación y especialidades</h2>
-          <p class="section-subtitle">Un perfil que combina base clínica en nutrición con amplia experiencia práctica en restauración colectiva, gestión de alérgenos y calidad alimentaria.</p>
+        <div class="define-header">
+          <span class="section-eyebrow">Enfoque</span>
+          <h2 class="section-title" id="enfoque-titulo">Lo que me define</h2>
+          <p class="section-subtitle">Años de práctica, estudio y oficio mirando la alimentación desde el criterio científico y el sentido común.</p>
         </div>
 
-        <div class="specialties-grid">
-          <article class="specialty-card">
-            <div class="specialty-icon icon-sage" aria-hidden="true">
+        <div class="define-grid">
+          <article class="define-card">
+            <div class="define-icon icon-sage" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <path d="M22 10L12 5 2 10l10 5 10-5z"/>
                 <path d="M6 12v5c3 3 9 3 12 0v-5"/>
               </svg>
             </div>
-            <h3 class="specialty-title">Nutrición y Dietética</h3>
-            <p class="specialty-desc">Graduada en Nutrición Humana y Dietética por la Universidad de Barcelona y Postgrado en Patologías Alimentarias por la Universidad de Cádiz.</p>
+            <h3 class="define-title">Rigor con pies en la tierra</h3>
+            <p class="define-desc">Formación sólida en Nutrición Humana y Dietética (UB) y Patologías Alimentarias (UCA), llevada al día a día real sin normas rígidas ni alarmismos.</p>
           </article>
 
-          <article class="specialty-card">
-            <div class="specialty-icon icon-peach" aria-hidden="true">
+          <article class="define-card">
+            <div class="define-icon icon-peach" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <path d="M3 11h18"/>
                 <path d="M5 11a7 7 0 0 0 14 0"/>
@@ -1071,87 +1020,82 @@
                 <path d="M12 18v2"/>
               </svg>
             </div>
-            <h3 class="specialty-title">Dietas especiales y colectividades</h3>
-            <p class="specialty-desc">Supervisión de menús terapéuticos, alergias, intolerancias y adaptación de dietas en entornos escolares y de restauración colectiva.</p>
+            <h3 class="define-title">Mirada práctica en colectividades</h3>
+            <p class="define-desc">Amplia experiencia cuidando dietas especiales, alergias e intolerancias en entornos donde la seguridad del comensal no admite margen de error.</p>
           </article>
 
-          <article class="specialty-card">
-            <div class="specialty-icon icon-butter" aria-hidden="true">
+          <article class="define-card">
+            <div class="define-icon icon-butter" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                 <path d="M9 12l2 2 4-4"/>
               </svg>
             </div>
-            <h3 class="specialty-title">Calidad y Seguridad Alimentaria</h3>
-            <p class="specialty-desc">Elaboración y seguimiento de sistemas APPCC, revisión de etiquetado, fichas técnicas, auditorías y formación en higiene alimentaria.</p>
+            <h3 class="define-title">Cultura de calidad y seguridad</h3>
+            <p class="define-desc">Dominio del etiquetado, los protocolos APPCC y la higiene alimentaria, con vocación por explicar lo complejo de forma sencilla y comprensible.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Trayectoria profesional -->
-    <section class="trajectory-band" id="trayectoria" aria-labelledby="trayectoria-titulo">
+    <!-- Cualidades y forma de entender la nutrición (banda crema #F4F6EE, 2x2) -->
+    <section class="qualities-band" aria-labelledby="cualidades-titulo">
       <div class="wrap">
-        <div class="trajectory-header">
-          <span class="section-eyebrow">Recorrido</span>
-          <h2 class="section-title" id="trayectoria-titulo">Trayectoria profesional</h2>
-          <p class="section-subtitle">Más de dos décadas trabajando entre nutrición clínica, colectividades, seguridad alimentaria y divulgación.</p>
+        <div class="qualities-header">
+          <span class="section-eyebrow">Manera de trabajar</span>
+          <h2 class="section-title" id="cualidades-titulo">Cualidades y forma de entender la nutrición</h2>
+          <p class="section-subtitle">Más allá de los títulos y los protocolos, hay una forma de mirar y cuidar cada detalle que guía todo lo que hago.</p>
         </div>
 
-        <div class="timeline">
-          <article class="timeline-item is-current">
-            <div class="timeline-top">
-              <div>
-                <h3 class="timeline-company">Compass Group</h3>
-                <div class="timeline-role">Dietista Nutricionista</div>
-              </div>
-              <span class="timeline-meta">may. 2025 – actualidad · Aranjuez, Madrid</span>
+        <div class="qualities-grid">
+          <article class="quality-card">
+            <div class="quality-badge icon-sage" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
             </div>
-            <p class="timeline-desc">Gestión y supervisión de dietas especiales y terapéuticas (alergias, intolerancias y necesidades médicas) en comedor escolar, control de emplatado, etiquetado/fichas técnicas y seguimiento APPCC.</p>
+            <div>
+              <h3 class="quality-title">Criterio y rigor</h3>
+              <p class="quality-desc">Información contrastada, alejada de modas pasajeras y mitos alimentarios.</p>
+            </div>
           </article>
 
-          <article class="timeline-item">
-            <div class="timeline-top">
-              <div>
-                <h3 class="timeline-company">AMATISTA CATERING SL</h3>
-                <div class="timeline-role">Dietista-nutricionista</div>
-              </div>
-              <span class="timeline-meta">oct. 2021 – oct. 2024 · San Martín de la Vega, Madrid</span>
+          <article class="quality-card">
+            <div class="quality-badge icon-peach" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
             </div>
-            <p class="timeline-desc">Elaboración de menús de colectividades (escuelas infantiles, residencias, campamentos), adaptación de catering para alérgicos, intolerantes, veganos y vegetarianos, y mantenimiento APPCC.</p>
+            <div>
+              <h3 class="quality-title">Cercanía y empatía</h3>
+              <p class="quality-desc">Entender la comida desde la realidad de cada persona, no desde un papel ideal.</p>
+            </div>
           </article>
 
-          <article class="timeline-item is-current">
-            <div class="timeline-top">
-              <div>
-                <h3 class="timeline-company">Dieticia</h3>
-                <div class="timeline-role">Dietista-Nutricionista y Divulgación</div>
-              </div>
-              <span class="timeline-meta">ago. 2020 – actualidad</span>
+          <article class="quality-card">
+            <div class="quality-badge icon-butter" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="M20 20l-3.5-3.5"/>
+              </svg>
             </div>
-            <p class="timeline-desc">Proyecto personal dedicado a la divulgación sobre educación nutricional y hábitos saludables.</p>
+            <div>
+              <h3 class="quality-title">Atención al detalle</h3>
+              <p class="quality-desc">El cuidado en lo pequeño (un ingrediente, una etiqueta, un protocolo) es lo que da tranquilidad.</p>
+            </div>
           </article>
 
-          <article class="timeline-item">
-            <div class="timeline-top">
-              <div>
-                <h3 class="timeline-company">Asesoría de Seguridad Alimentaria R&amp;A, S.L.</h3>
-                <div class="timeline-role">Técnico de Calidad</div>
-              </div>
-              <span class="timeline-meta">ene. 2009 – may. 2014 · Illescas</span>
+          <article class="quality-card">
+            <div class="quality-badge icon-sage" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+              </svg>
             </div>
-            <p class="timeline-desc">Programas de autocontrol (APPCC), auditorías internas y externas, autorizaciones sanitarias, toma de muestras, legislación alimentaria y formadora de manipulador de alimentos.</p>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-top">
-              <div>
-                <h3 class="timeline-company">Farmadieta</h3>
-                <div class="timeline-role">Dietista/Nutricionista</div>
-              </div>
-              <span class="timeline-meta">abr. 2005 – nov. 2008 · Barcelona</span>
+            <div>
+              <h3 class="quality-title">Vocación divulgativa</h3>
+              <p class="quality-desc">Traducir la ciencia y la normativa en ideas claras que cualquiera pueda aplicar.</p>
             </div>
-            <p class="timeline-desc">Elaboración y seguimiento de dietas, soporte nutricional en distintas patologías y redacción de boletines nutricionales.</p>
           </article>
         </div>
       </div>
@@ -1164,7 +1108,7 @@
           <div class="contact-copy">
             <span class="section-eyebrow">Contacto</span>
             <h2 class="section-title" id="contacto-titulo">Redes y contacto</h2>
-            <p>Puedes encontrarme y seguir mis publicaciones en redes.</p>
+            <p>Si te apetece leer más o saludar, nos encontramos en redes.</p>
           </div>
 
           <div class="social-grid">
