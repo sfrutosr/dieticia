@@ -1,0 +1,95 @@
+{{- $url := .Permalink -}}
+{{- $title := .Title | plainify -}}
+{{- $encodedURL := $url | urlquery -}}
+{{- $encodedTitle := $title | urlquery -}}
+{{- $waText := printf "%s — %s" $title $url | urlquery -}}
+
+<section class="dieticia-share" aria-label="Compartir este artículo">
+  <span class="dieticia-share-label">Compartir</span>
+  <ul class="dieticia-share-list">
+    <li>
+      <a class="dieticia-share-btn"
+         href="https://t.me/share/url?url={{ $encodedURL }}&amp;text={{ $encodedTitle }}"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Compartir en Telegram" title="Compartir en Telegram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+        </svg>
+      </a>
+    </li>
+    <li>
+      <a class="dieticia-share-btn"
+         href="https://www.linkedin.com/sharing/share-offsite/?url={{ $encodedURL }}"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Compartir en LinkedIn" title="Compartir en LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+        </svg>
+      </a>
+    </li>
+    <li>
+      <a class="dieticia-share-btn"
+         href="https://api.whatsapp.com/send?text={{ $waText }}"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Compartir en WhatsApp" title="Compartir en WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 13.99c-.25.7-1.43 1.33-2 1.41-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.14 1.01 2.09 1.33 2.39 1.48.3.15.48.12.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.13.08.73-.17 1.43z"/>
+        </svg>
+      </a>
+    </li>
+    <li>
+      <a class="dieticia-share-btn"
+         href="https://x.com/intent/tweet?url={{ $encodedURL }}&amp;text={{ $encodedTitle }}"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Compartir en X" title="Compartir en X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      </a>
+    </li>
+    <li>
+      <button class="dieticia-share-btn dieticia-share-copy"
+              type="button"
+              data-share-url="{{ $url }}"
+              aria-label="Copiar enlace del artículo" title="Copiar enlace">
+        <svg class="dieticia-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+        </svg>
+        <span class="dieticia-copy-feedback" aria-live="polite">¡Enlace copiado!</span>
+      </button>
+    </li>
+  </ul>
+</section>
+<script>
+  (function () {
+    var btn = document.querySelector(".dieticia-share-copy");
+    if (!btn) return;
+    var timer = null;
+    btn.addEventListener("click", function () {
+      var url = btn.getAttribute("data-share-url") || window.location.href;
+      var confirmCopy = function () {
+        btn.classList.add("is-copied");
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          btn.classList.remove("is-copied");
+        }, 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(confirmCopy).catch(function () {});
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = url;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          if (document.execCommand("copy")) confirmCopy();
+        } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    });
+  })();
+</script>

@@ -1,1 +1,8 @@
 .DS_Store
+migracion/
+uploads/
+*.xml
+_site/
+blog/public/
+blog/resources/_gen/
+blog/.hugo_build.lock

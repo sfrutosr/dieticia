@@ -1,0 +1,86 @@
+baseURL = "https://dieticia.com/blog/"
+locale = "es-es"
+defaultContentLanguage = "es"
+title = "Blog de Dieticia"
+theme = "PaperMod"
+buildFuture = true
+enableRobotsTXT = true
+copyright = "© 2026 dieticia.com · Leticia Medialdea"
+
+[pagination]
+  pagerSize = 10
+
+[permalinks]
+  posts = "/:slug/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  env = "production"
+  author = "Leticia Medialdea"
+  description = "Artículos, divulgación y reflexiones sobre alimentación, seguridad alimentaria y hábitos saludables."
+  defaultTheme = "light"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowRssButtonInSectionTermList = true
+  disableSpecial1stPost = true
+  comments = true
+  images = ["https://dieticia.com/logo.jpg"]
+
+  [params.label]
+    text = "Blog de Dieticia"
+
+  [params.homeInfoParams]
+    Title = "El blog de Dieticia"
+    Content = "Divulgación clara, seguridad alimentaria explicada sin tecnicismos y reflexiones para tomar mejores decisiones en la mesa."
+
+  [params.assets]
+    favicon = "favicon.png"
+    favicon16x16 = "favicon.png"
+    favicon32x32 = "favicon.png"
+    apple_touch_icon = "favicon.png"
+    theme_color = "#FAFAF7"
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 2
+    keys = ["title", "permalink", "summary", "content"]
+
+[menu]
+  [[menu.main]]
+    identifier = "home-root"
+    name = "← dieticia.com"
+    url = "../"
+    weight = 1
+  [[menu.main]]
+    identifier = "categories"
+    name = "Categorías"
+    url = "/categories/"
+    weight = 2
+  [[menu.main]]
+    identifier = "archives"
+    name = "Archivo"
+    url = "/archives/"
+    weight = 3
+  [[menu.main]]
+    identifier = "search"
+    name = "Buscar"
+    url = "/search/"
+    weight = 4

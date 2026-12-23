@@ -1,0 +1,515 @@
+/* Coherencia visual con la portada neutra y cálida de dieticia.com */
+:root {
+  --theme: #FAFAF7;
+  --entry: #FFFFFF;
+  --primary: #1F2328;
+  --secondary: #57606A;
+  --tertiary: #E5E3DC;
+  --content: #1F2328;
+  --code-block-bg: #2C302E;
+  --code-bg: #F3F2EE;
+  --border: #E5E3DC;
+  --radius: 20px;
+
+  --dieticia-accent: #2C302E;
+  --dieticia-accent-hover: #3A403D;
+  --dieticia-accent-ink: #FFFFFF;
+  --dieticia-green: #6E9440;
+  --dieticia-green-ink: #4F6E2A;
+  --dieticia-subtle: #F3F2EE;
+  --dieticia-border-hover: #CFCBC0;
+  --dieticia-shadow: 0 8px 26px rgba(31, 35, 40, 0.04);
+  --dieticia-shadow-hover: 0 14px 34px rgba(31, 35, 40, 0.075);
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  --theme: #161716;
+  --entry: #1F211F;
+  --primary: #F2F1ED;
+  --secondary: #A8A7A1;
+  --tertiary: #2E312E;
+  --content: #E6E5E0;
+  --code-block-bg: #1F211F;
+  --code-bg: #1B1D1B;
+  --border: #2E312E;
+
+  --dieticia-accent: #F2F1ED;
+  --dieticia-accent-hover: #E3E1DA;
+  --dieticia-accent-ink: #161716;
+  --dieticia-green: #84AD52;
+  --dieticia-green-ink: #9BC26B;
+  --dieticia-subtle: #262926;
+  --dieticia-border-hover: #424742;
+  --dieticia-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+  --dieticia-shadow-hover: 0 16px 36px rgba(0, 0, 0, 0.34);
+}
+
+body,
+.list,
+[data-theme="dark"] .list {
+  background: var(--theme);
+  color: var(--primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Cabecera limpia */
+.header {
+  background: var(--theme);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo a {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo a::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dieticia-green);
+  flex-shrink: 0;
+}
+
+#menu a {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--secondary);
+  transition: color 0.2s ease;
+}
+
+#menu a:hover {
+  color: var(--dieticia-green-ink);
+}
+
+#menu .active {
+  color: var(--primary);
+  border-bottom: 2px solid var(--dieticia-green);
+}
+
+#menu li:first-child {
+  display: inline-flex;
+  align-items: center;
+}
+
+#menu li:first-child a {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.2;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--dieticia-subtle);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+#menu li:first-child a:hover {
+  border-color: var(--dieticia-green);
+  color: var(--dieticia-green-ink);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-switches {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+button#theme-toggle.theme-toggle {
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  max-height: 36px;
+  padding: 0;
+  margin: 0 0 0 10px;
+  line-height: 1;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  background: var(--entry);
+  color: var(--secondary);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+button#theme-toggle.theme-toggle:hover {
+  background: var(--dieticia-subtle);
+  border-color: var(--dieticia-border-hover);
+  color: var(--primary);
+}
+
+/* Tipografía editorial */
+.home-info .entry-header h1,
+.page-header h1,
+.post-title,
+.entry-header h2,
+.post-content h2,
+.post-content h3,
+.archive-year-header,
+.comments-x-title {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  color: var(--primary);
+}
+
+.home-info {
+  min-height: auto;
+  margin: 28px 0 36px;
+  padding: 32px 34px;
+  border-radius: 24px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+}
+
+.home-info .entry-header h1 {
+  font-size: clamp(1.9rem, 3.6vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.home-info .entry-content {
+  margin: 12px 0 0;
+  color: var(--secondary);
+  font-size: 1.03rem;
+  line-height: 1.68;
+}
+
+/* Tarjetas de artículos */
+.post-entry {
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 24px 26px;
+  margin-bottom: 20px;
+  box-shadow: var(--dieticia-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.post-entry:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--dieticia-shadow-hover);
+  border-color: var(--dieticia-border-hover);
+}
+
+.entry-cover {
+  margin-bottom: 18px;
+  border-radius: 16px;
+  background: var(--code-bg);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.entry-cover img {
+  border-radius: 16px;
+  max-height: 320px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.entry-header h2 {
+  font-size: 1.38rem;
+  line-height: 1.28;
+}
+
+.entry-content {
+  color: var(--secondary);
+  font-size: 0.96rem;
+  line-height: 1.66;
+}
+
+.entry-footer,
+.post-meta,
+.breadcrumbs {
+  color: var(--secondary);
+  font-size: 0.86rem;
+}
+
+/* Contenido de artículo */
+.post-title {
+  font-size: clamp(1.95rem, 4vw, 2.75rem);
+  line-height: 1.14;
+}
+
+.post-description {
+  display: none;
+}
+
+.post-content {
+  color: var(--content);
+  font-size: 1.04rem;
+  line-height: 1.78;
+}
+
+.post-content a {
+  box-shadow: 0 1px 0 var(--dieticia-green);
+  transition: color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-content a:hover {
+  color: var(--dieticia-green-ink);
+  box-shadow: 0 2px 0 var(--dieticia-green);
+}
+
+.post-content img {
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  margin: 1.5rem auto;
+}
+
+.post-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.6rem 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.post-content table th,
+.post-content table td {
+  border: 1px solid var(--border);
+  padding: 11px 14px;
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.post-content table th {
+  background: var(--code-bg);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Etiquetas y navegación entre posts */
+.post-tags a {
+  border-radius: 999px;
+  background: var(--dieticia-subtle);
+  border: 1px solid var(--border);
+  color: var(--secondary);
+  padding: 0 14px;
+  font-size: 0.85rem;
+}
+
+.post-tags a:hover {
+  border-color: var(--dieticia-green);
+  color: var(--primary);
+  background: var(--entry);
+}
+
+.paginav {
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: var(--entry);
+}
+
+.paginav a:hover {
+  background: var(--dieticia-subtle);
+}
+
+.pagination a {
+  border-radius: 999px;
+  background: var(--dieticia-accent);
+  color: var(--dieticia-accent-ink);
+  font-weight: 600;
+  padding: 0 20px;
+}
+
+.pagination a:hover {
+  background: var(--dieticia-accent-hover);
+}
+
+/* Bloque personalizado de compartir (5 iconos limpios) */
+.dieticia-share {
+  margin-top: 24px;
+  padding: 18px 22px;
+  border-radius: 20px;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dieticia-share-label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.dieticia-share-list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.dieticia-share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background: var(--dieticia-subtle);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  text-decoration: none;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+
+.dieticia-share-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--dieticia-green);
+  color: var(--dieticia-green-ink);
+  background: var(--entry);
+}
+
+.dieticia-share-btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.dieticia-share-copy.is-copied {
+  border-color: var(--dieticia-green);
+  color: var(--dieticia-green-ink);
+  background: var(--entry);
+}
+
+.dieticia-copy-feedback {
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: none;
+}
+
+.dieticia-share-copy.is-copied .dieticia-copy-feedback {
+  display: inline;
+}
+
+/* Bloque minimalista de comentarios en X */
+.comments-x {
+  margin-top: 28px;
+  padding: 28px 30px;
+  border-radius: 22px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.comments-x-body {
+  max-width: 460px;
+}
+
+.comments-x-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+  line-height: 1.25;
+}
+
+.comments-x-text {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--secondary);
+}
+
+.comments-x-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--dieticia-accent);
+  color: var(--dieticia-accent-ink);
+  font-size: 0.93rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.comments-x-btn:hover {
+  background: var(--dieticia-accent-hover);
+  transform: translateY(-1px);
+}
+
+.comments-x-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+/* Buscador */
+#searchbox input {
+  border-radius: 16px;
+  border: 1.5px solid var(--border);
+  background: var(--entry);
+  color: var(--primary);
+  padding: 10px 16px;
+}
+
+#searchbox input:focus {
+  border-color: var(--dieticia-green);
+}
+
+/* Pie de página */
+.footer {
+  border-top: 1px solid var(--border);
+  color: var(--secondary);
+}
+
+.footer a:hover {
+  color: var(--dieticia-green-ink);
+}
+
+@media (max-width: 640px) {
+  .home-info {
+    padding: 24px 22px;
+  }
+  .post-entry {
+    padding: 20px;
+  }
+  .dieticia-share {
+    padding: 16px 18px;
+  }
+  .comments-x {
+    padding: 22px 20px;
+  }
+}
