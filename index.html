@@ -880,10 +880,10 @@
       color: var(--green-touch-ink);
     }
 
-    /* Pie de página sencillo */
+    /* Pie de página */
     .site-footer {
       border-top: 1px solid var(--border-soft);
-      padding: 28px 0 36px;
+      padding: 28px 0 38px;
       background-color: var(--bg-main);
       transition: background-color 0.28s ease, border-color 0.28s ease;
     }
@@ -892,14 +892,33 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 18px 24px;
       flex-wrap: wrap;
-      font-size: 0.92rem;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .footer-brand {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .footer-sub {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 8px;
+      font-size: 0.86rem;
       color: var(--ink-muted);
     }
 
     .footer-blog-link {
-      color: var(--ink-primary);
+      color: var(--ink-secondary);
       font-weight: 600;
       text-decoration: none;
       transition: color 0.2s ease;
@@ -909,6 +928,48 @@
       color: var(--green-touch-ink);
       text-decoration: underline;
       text-underline-offset: 4px;
+    }
+
+    .copy-url-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-soft);
+      background-color: var(--surface-card);
+      color: var(--ink-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.87rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .copy-url-btn:hover {
+      background-color: var(--surface-subtle);
+      border-color: var(--border-hover);
+      color: var(--ink-primary);
+      transform: translateY(-1px);
+    }
+
+    .copy-url-btn.is-copied {
+      border-color: var(--green-touch);
+      color: var(--green-touch-ink);
+      background-color: var(--surface-card);
+    }
+
+    .copy-url-btn svg {
+      width: 15px;
+      height: 15px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+      pointer-events: none;
     }
 
     /* Responsive */
@@ -992,7 +1053,14 @@
       }
       .footer-inner {
         flex-direction: column;
+        align-items: center;
         text-align: center;
+      }
+      .footer-meta {
+        align-items: center;
+      }
+      .footer-sub {
+        justify-content: center;
       }
     }
 
@@ -1297,11 +1365,25 @@
     </section>
   </main>
 
-  <!-- Pie de página sencillo -->
+  <!-- Pie de página -->
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>© 2026 dieticia.com · Leticia Medialdea</span>
-      <a class="footer-blog-link" href="./blog/">Ir al blog de Dieticia →</a>
+      <div class="footer-meta">
+        <span class="footer-brand">© 2026 dieticia.com · Leticia Medialdea</span>
+        <span class="footer-sub">
+          <span>HTML/CSS puro · 0 cookies · 0 trackers</span>
+          <span aria-hidden="true">·</span>
+          <a class="footer-blog-link" href="./blog/">Blog</a>
+        </span>
+      </div>
+
+      <button class="copy-url-btn" id="copyUrlBtn" type="button">
+        <svg id="copyUrlIcon" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </svg>
+        <span id="copyUrlText" aria-live="polite">Copiar URL</span>
+      </button>
     </div>
   </footer>
 
@@ -1383,6 +1465,55 @@
       const fallbackLogo = () => navBrand.classList.add('is-fallback');
       if (navLogoLight.complete && navLogoLight.naturalWidth === 0) fallbackLogo();
       else navLogoLight.addEventListener('error', fallbackLogo, { once: true });
+    }
+
+    // Botón Copiar URL en el pie de página
+    const copyUrlBtn = document.getElementById('copyUrlBtn');
+    const copyUrlText = document.getElementById('copyUrlText');
+    const copyUrlIcon = document.getElementById('copyUrlIcon');
+    const copyIconMarkup = '<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>';
+    const checkIconMarkup = '<polyline points="20 6 9 17 4 12"/>';
+    let copyResetTimer = null;
+
+    if (copyUrlBtn && copyUrlText) {
+      copyUrlBtn.addEventListener('click', async () => {
+        const url = window.location.href;
+        let copied = false;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(url);
+            copied = true;
+          }
+        } catch {
+          copied = false;
+        }
+        if (!copied) {
+          const ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            copied = document.execCommand('copy');
+          } catch {
+            copied = false;
+          }
+          document.body.removeChild(ta);
+        }
+        if (copied) {
+          copyUrlBtn.classList.add('is-copied');
+          copyUrlText.textContent = '¡URL copiada!';
+          if (copyUrlIcon) copyUrlIcon.innerHTML = checkIconMarkup;
+          clearTimeout(copyResetTimer);
+          copyResetTimer = setTimeout(() => {
+            copyUrlBtn.classList.remove('is-copied');
+            copyUrlText.textContent = 'Copiar URL';
+            if (copyUrlIcon) copyUrlIcon.innerHTML = copyIconMarkup;
+          }, 2000);
+        }
+      });
     }
   </script>
 </body>
