@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="theme-color" content="#FCFBF8">
+  <meta name="theme-color" id="themeColorMeta" content="#FAFAF7">
   <title>Leticia Medialdea · Dieticia — Nutrición, Seguridad Alimentaria y Blog</title>
   <meta name="description" content="Leticia Medialdea: más de veinte años conviviendo con la nutrición, la seguridad alimentaria y las cocinas colectivas. Un cuaderno abierto con criterio, calma y artículos útiles sobre cómo comemos.">
   <link rel="canonical" href="https://dieticia.com/">
@@ -35,29 +35,40 @@
 
   <style>
     :root {
-      --bg-ivory: #FCFBF8;
-      --bg-cream: #F4F6EE;
-      --bg-sage-soft: #EEF4E5;
-      --surface-white: #FFFFFF;
+      color-scheme: light;
+      --bg-main: #FAFAF7;
+      --bg-header: rgba(250, 250, 247, 0.96);
+      --bg-band: #F3F2EE;
+      --surface-card: #FFFFFF;
+      --surface-subtle: #F3F2EE;
 
-      --green-primary: #74A33A;
-      --green-hover: #618A2E;
-      --green-deep: #486B1F;
+      --ink-primary: #1F2328;
+      --ink-secondary: #57606A;
+      --ink-muted: #636C76;
 
-      --pastel-sage: #E9F2DC;
-      --pastel-peach: #F4E7DD;
-      --peach-ink: #9E5632;
-      --pastel-butter: #FBF3D5;
-      --butter-ink: #866418;
+      --accent-dark: #2C302E;
+      --accent-dark-hover: #3A403D;
+      --accent-dark-ink: #FFFFFF;
 
-      --ink-primary: #24301D;
-      --ink-secondary: #4E5B47;
-      --ink-muted: #687560;
+      --green-touch: #6E9440;
+      --green-touch-ink: #4F6E2A;
 
-      --border-soft: #E8EBE0;
-      --border-green-soft: #D6E4C3;
-      --shadow-soft: 0 10px 30px rgba(42, 56, 28, 0.045);
-      --shadow-hover: 0 16px 38px rgba(42, 56, 28, 0.08);
+      --pastel-sand: #EFECE4;
+      --pastel-sand-ink: #4A473E;
+      --pastel-peach: #F5EAE2;
+      --pastel-peach-ink: #8C5A3C;
+      --pastel-stone: #EAECEE;
+      --pastel-stone-ink: #47515C;
+
+      --border-soft: #E5E3DC;
+      --border-hover: #CFCBC0;
+      --shadow-soft: 0 8px 26px rgba(31, 35, 40, 0.04);
+      --shadow-hover: 0 14px 34px rgba(31, 35, 40, 0.075);
+      --btn-shadow: 0 6px 18px rgba(44, 48, 46, 0.14);
+      --btn-shadow-hover: 0 10px 24px rgba(44, 48, 46, 0.20);
+
+      --portrait-ring: #FFFFFF;
+      --portrait-bg: #EFECE4;
 
       --font-display: "Fraunces", Georgia, "Times New Roman", serif;
       --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -67,6 +78,43 @@
       --radius-lg: 28px;
       --radius-pill: 999px;
       --max-width: 1080px;
+    }
+
+    body.dark-theme {
+      color-scheme: dark;
+      --bg-main: #161716;
+      --bg-header: rgba(22, 23, 22, 0.96);
+      --bg-band: #1B1D1B;
+      --surface-card: #1F211F;
+      --surface-subtle: #262926;
+
+      --ink-primary: #F2F1ED;
+      --ink-secondary: #A8A7A1;
+      --ink-muted: #989791;
+
+      --accent-dark: #F2F1ED;
+      --accent-dark-hover: #E3E1DA;
+      --accent-dark-ink: #161716;
+
+      --green-touch: #84AD52;
+      --green-touch-ink: #9BC26B;
+
+      --pastel-sand: #2A2824;
+      --pastel-sand-ink: #DCD5C7;
+      --pastel-peach: #2E2520;
+      --pastel-peach-ink: #E0BCA7;
+      --pastel-stone: #25282B;
+      --pastel-stone-ink: #C8CFD7;
+
+      --border-soft: #2E312E;
+      --border-hover: #424742;
+      --shadow-soft: 0 10px 28px rgba(0, 0, 0, 0.22);
+      --shadow-hover: 0 16px 36px rgba(0, 0, 0, 0.34);
+      --btn-shadow: 0 6px 18px rgba(0, 0, 0, 0.26);
+      --btn-shadow-hover: 0 10px 24px rgba(0, 0, 0, 0.36);
+
+      --portrait-ring: #262926;
+      --portrait-bg: #262926;
     }
 
     * {
@@ -81,11 +129,12 @@
 
     body {
       font-family: var(--font-sans);
-      background-color: var(--bg-ivory);
+      background-color: var(--bg-main);
       color: var(--ink-primary);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
+      transition: background-color 0.28s ease, color 0.28s ease;
     }
 
     a {
@@ -94,7 +143,7 @@
 
     a:focus-visible,
     button:focus-visible {
-      outline: 2px solid var(--green-deep);
+      outline: 2px solid var(--green-touch);
       outline-offset: 3px;
     }
 
@@ -110,8 +159,9 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background-color: rgba(252, 251, 248, 0.96);
+      background-color: var(--bg-header);
       border-bottom: 1px solid var(--border-soft);
+      transition: background-color 0.28s ease, border-color 0.28s ease;
     }
 
     .nav-inner {
@@ -133,17 +183,33 @@
     .brand-logo-img {
       height: 46px;
       width: auto;
-      display: block;
       object-fit: contain;
+    }
+
+    .brand-logo-light {
+      display: block;
+    }
+
+    .brand-logo-dark {
+      display: none;
+    }
+
+    body.dark-theme .brand-logo-light {
+      display: none;
+    }
+
+    body.dark-theme .brand-logo-dark {
+      display: block;
     }
 
     .brand-fallback {
       display: none;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
     }
 
-    .brand.is-fallback .brand-logo-img {
+    .brand.is-fallback .brand-logo-light,
+    .brand.is-fallback .brand-logo-dark {
       display: none;
     }
 
@@ -151,26 +217,12 @@
       display: inline-flex;
     }
 
-    .brand-leaf {
-      width: 32px;
-      height: 32px;
+    .brand-dot {
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
-      background-color: var(--pastel-sage);
-      color: var(--green-primary);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+      background-color: var(--green-touch);
       flex-shrink: 0;
-    }
-
-    .brand-leaf svg {
-      width: 17px;
-      height: 17px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
     }
 
     .brand-wordmark {
@@ -178,18 +230,24 @@
       font-size: 1.4rem;
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: var(--green-primary);
+      color: var(--ink-primary);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 24px;
       list-style: none;
     }
 
     .nav-link {
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       font-weight: 500;
       color: var(--ink-secondary);
       text-decoration: none;
@@ -197,26 +255,67 @@
     }
 
     .nav-link:hover {
-      color: var(--green-deep);
+      color: var(--green-touch-ink);
     }
 
     .nav-link-blog {
       display: inline-flex;
       align-items: center;
-      padding: 8px 18px;
+      gap: 7px;
+      padding: 7px 16px;
       border-radius: var(--radius-pill);
-      background-color: var(--bg-sage-soft);
-      border: 1px solid var(--border-green-soft);
-      color: var(--green-deep);
-      font-size: 0.94rem;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      color: var(--ink-primary);
+      font-size: 0.93rem;
       font-weight: 600;
       text-decoration: none;
-      transition: background-color 0.2s ease, transform 0.2s ease;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
     }
 
     .nav-link-blog:hover {
-      background-color: var(--pastel-sage);
+      border-color: var(--green-touch);
       transform: translateY(-1px);
+    }
+
+    .nav-blog-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--green-touch);
+      flex-shrink: 0;
+    }
+
+    .theme-toggle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border-soft);
+      background-color: var(--surface-card);
+      color: var(--ink-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .theme-toggle:hover {
+      background-color: var(--surface-subtle);
+      color: var(--ink-primary);
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+
+    .theme-toggle svg {
+      width: 17px;
+      height: 17px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     /* Botones generales */
@@ -227,19 +326,19 @@
       gap: 8px;
       padding: 14px 26px;
       border-radius: var(--radius-pill);
-      background-color: var(--green-primary);
-      color: #FFFFFF;
+      background-color: var(--accent-dark);
+      color: var(--accent-dark-ink);
       font-size: 0.97rem;
       font-weight: 600;
       text-decoration: none;
-      box-shadow: 0 8px 22px rgba(116, 163, 58, 0.24);
+      box-shadow: var(--btn-shadow);
       transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .btn-primary:hover {
-      background-color: var(--green-hover);
+      background-color: var(--accent-dark-hover);
       transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(97, 138, 46, 0.28);
+      box-shadow: var(--btn-shadow-hover);
     }
 
     .btn-secondary {
@@ -249,7 +348,7 @@
       gap: 8px;
       padding: 14px 26px;
       border-radius: var(--radius-pill);
-      background-color: var(--surface-white);
+      background-color: var(--surface-card);
       color: var(--ink-primary);
       border: 1.5px solid var(--border-soft);
       font-size: 0.97rem;
@@ -259,8 +358,8 @@
     }
 
     .btn-secondary:hover {
-      background-color: var(--bg-cream);
-      border-color: var(--border-green-soft);
+      background-color: var(--surface-subtle);
+      border-color: var(--border-hover);
       transform: translateY(-2px);
     }
 
@@ -283,18 +382,19 @@
       gap: 8px;
       padding: 8px 16px;
       border-radius: var(--radius-pill);
-      background-color: var(--pastel-butter);
-      color: var(--butter-ink);
-      font-size: 0.88rem;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      color: var(--ink-secondary);
+      font-size: 0.87rem;
       font-weight: 600;
       margin-bottom: 20px;
     }
 
     .hero-pill-dot {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
-      background-color: var(--green-primary);
+      background-color: var(--green-touch);
       flex-shrink: 0;
     }
 
@@ -345,6 +445,7 @@
       border-radius: 44% 56% 48% 52% / 46% 44% 56% 54%;
       background-color: var(--pastel-peach);
       z-index: 0;
+      transition: background-color 0.28s ease;
     }
 
     .portrait-frame {
@@ -353,13 +454,14 @@
       width: 100%;
       height: 100%;
       border-radius: 48% 52% 44% 56% / 50% 46% 54% 50%;
-      background: linear-gradient(155deg, var(--bg-sage-soft) 0%, var(--bg-cream) 65%, var(--pastel-butter) 100%);
-      border: 6px solid var(--surface-white);
+      background-color: var(--portrait-bg);
+      border: 6px solid var(--portrait-ring);
       box-shadow: var(--shadow-soft);
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
+      transition: border-color 0.28s ease, background-color 0.28s ease;
     }
 
     .portrait-fallback {
@@ -379,7 +481,7 @@
       font-weight: 700;
       line-height: 1;
       letter-spacing: -0.03em;
-      color: var(--green-deep);
+      color: var(--ink-primary);
     }
 
     .portrait-img {
@@ -404,11 +506,11 @@
     /* Encabezados de sección */
     .section-eyebrow {
       display: inline-block;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 700;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: var(--green-deep);
+      color: var(--ink-muted);
       margin-bottom: 10px;
     }
 
@@ -429,20 +531,20 @@
       max-width: 680px;
     }
 
-    /* Paleta de círculos de iconos pastel */
-    .icon-sage {
-      background-color: var(--pastel-sage);
-      color: var(--green-deep);
+    /* Paleta neutra / pastel muy suave para círculos de iconos */
+    .icon-sand {
+      background-color: var(--pastel-sand);
+      color: var(--pastel-sand-ink);
     }
 
     .icon-peach {
       background-color: var(--pastel-peach);
-      color: var(--peach-ink);
+      color: var(--pastel-peach-ink);
     }
 
-    .icon-butter {
-      background-color: var(--pastel-butter);
-      color: var(--butter-ink);
+    .icon-stone {
+      background-color: var(--pastel-stone);
+      color: var(--pastel-stone-ink);
     }
 
     /* Bloque protagonista: El blog de Dieticia */
@@ -451,28 +553,37 @@
     }
 
     .blog-banner {
-      background-color: var(--bg-sage-soft);
-      border: 1px solid var(--border-green-soft);
+      background-color: var(--bg-band);
+      border: 1px solid var(--border-soft);
       border-radius: var(--radius-lg);
       padding: 46px 50px;
       display: grid;
       grid-template-columns: 1.18fr 0.82fr;
       align-items: center;
       gap: 40px;
+      transition: background-color 0.28s ease, border-color 0.28s ease;
     }
 
     .blog-kicker {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
       padding: 6px 14px;
       border-radius: var(--radius-pill);
-      background-color: var(--surface-white);
-      color: var(--green-deep);
+      background-color: var(--surface-card);
+      color: var(--ink-secondary);
       font-size: 0.82rem;
       font-weight: 700;
       margin-bottom: 16px;
-      border: 1px solid rgba(116, 163, 58, 0.20);
+      border: 1px solid var(--border-soft);
+    }
+
+    .blog-kicker-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--green-touch);
+      flex-shrink: 0;
     }
 
     .blog-text {
@@ -490,8 +601,8 @@
     }
 
     .blog-topic {
-      background-color: var(--surface-white);
-      border: 1px solid rgba(116, 163, 58, 0.16);
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-soft);
       border-radius: 20px;
       padding: 15px 18px;
       display: flex;
@@ -500,7 +611,8 @@
       font-size: 0.95rem;
       font-weight: 600;
       color: var(--ink-primary);
-      box-shadow: 0 6px 18px rgba(42, 56, 28, 0.04);
+      box-shadow: var(--shadow-soft);
+      transition: background-color 0.28s ease, border-color 0.28s ease;
     }
 
     .blog-topic-dot {
@@ -541,20 +653,20 @@
     }
 
     .define-card {
-      background-color: var(--surface-white);
+      background-color: var(--surface-card);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-card);
       padding: 32px 28px;
       box-shadow: var(--shadow-soft);
       display: flex;
       flex-direction: column;
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.28s ease;
     }
 
     .define-card:hover {
       transform: translateY(-3px);
       box-shadow: var(--shadow-hover);
-      border-color: var(--border-green-soft);
+      border-color: var(--border-hover);
     }
 
     .define-icon {
@@ -592,12 +704,13 @@
       color: var(--ink-secondary);
     }
 
-    /* Sección Cualidades y forma de entender la nutrición (banda crema #F4F6EE, grid 2x2) */
+    /* Sección Cualidades y forma de entender la nutrición (banda neutra arena #F3F2EE) */
     .qualities-band {
-      background-color: var(--bg-cream);
+      background-color: var(--bg-band);
       padding: 84px 0;
       border-top: 1px solid var(--border-soft);
       border-bottom: 1px solid var(--border-soft);
+      transition: background-color 0.28s ease, border-color 0.28s ease;
     }
 
     .qualities-header {
@@ -612,7 +725,7 @@
     }
 
     .quality-card {
-      background-color: var(--surface-white);
+      background-color: var(--surface-card);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-card);
       padding: 28px;
@@ -620,13 +733,13 @@
       display: flex;
       align-items: flex-start;
       gap: 18px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.28s ease;
     }
 
     .quality-card:hover {
       transform: translateY(-2px);
       box-shadow: var(--shadow-hover);
-      border-color: var(--border-green-soft);
+      border-color: var(--border-hover);
     }
 
     .quality-badge {
@@ -672,7 +785,7 @@
     }
 
     .contact-box {
-      background-color: var(--surface-white);
+      background-color: var(--surface-card);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-lg);
       padding: 46px 48px;
@@ -681,6 +794,7 @@
       grid-template-columns: 1fr 1fr;
       align-items: center;
       gap: 44px;
+      transition: background-color 0.28s ease, border-color 0.28s ease;
     }
 
     .contact-copy p {
@@ -703,7 +817,7 @@
       gap: 16px;
       padding: 14px 18px;
       border-radius: 20px;
-      background-color: var(--bg-ivory);
+      background-color: var(--bg-main);
       border: 1px solid var(--border-soft);
       text-decoration: none;
       transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
@@ -711,8 +825,8 @@
 
     .social-card:hover {
       transform: translateY(-2px);
-      background-color: var(--bg-cream);
-      border-color: var(--border-green-soft);
+      background-color: var(--surface-subtle);
+      border-color: var(--border-hover);
     }
 
     .social-left {
@@ -754,20 +868,22 @@
 
     .social-arrow {
       font-size: 1.1rem;
-      color: var(--green-deep);
-      transition: transform 0.2s ease;
+      color: var(--ink-muted);
+      transition: transform 0.2s ease, color 0.2s ease;
       flex-shrink: 0;
     }
 
     .social-card:hover .social-arrow {
       transform: translateX(3px);
+      color: var(--green-touch-ink);
     }
 
     /* Pie de página sencillo */
     .site-footer {
       border-top: 1px solid var(--border-soft);
       padding: 28px 0 36px;
-      background-color: var(--bg-ivory);
+      background-color: var(--bg-main);
+      transition: background-color 0.28s ease, border-color 0.28s ease;
     }
 
     .footer-inner {
@@ -781,14 +897,14 @@
     }
 
     .footer-blog-link {
-      color: var(--green-deep);
+      color: var(--ink-primary);
       font-weight: 600;
       text-decoration: none;
-      transition: opacity 0.2s ease;
+      transition: color 0.2s ease;
     }
 
     .footer-blog-link:hover {
-      opacity: 0.78;
+      color: var(--green-touch-ink);
       text-decoration: underline;
       text-underline-offset: 4px;
     }
@@ -826,27 +942,31 @@
       }
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 680px) {
       .nav-inner {
         padding: 12px 0;
         flex-wrap: wrap;
         gap: 10px;
       }
-      .site-nav {
-        width: 100%;
-      }
-      .nav-links {
+      .nav-right {
         width: 100%;
         justify-content: space-between;
         gap: 10px;
         padding-top: 10px;
         border-top: 1px solid var(--border-soft);
       }
+      .site-nav {
+        flex: 1;
+      }
+      .nav-links {
+        justify-content: space-between;
+        gap: 10px;
+      }
       .nav-link {
         font-size: 0.9rem;
       }
       .nav-link-blog {
-        padding: 6px 14px;
+        padding: 6px 13px;
         font-size: 0.88rem;
       }
       .hero {
@@ -887,31 +1007,41 @@
   </style>
 </head>
 <body>
+  <script>(function(){try{if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark-theme');}}catch(e){}})();</script>
 
   <!-- Cabecera de navegación limpia -->
   <header class="site-header">
     <div class="wrap nav-inner">
       <a class="brand" id="navBrand" href="./" aria-label="Dieticia, inicio">
-        <img class="brand-logo-img" id="navLogoImg" src="logo.png" alt="Dieticia" width="70" height="46" decoding="async" fetchpriority="high">
+        <img class="brand-logo-img brand-logo-light" id="navLogoLight" src="logo.png" alt="Dieticia" width="70" height="46" decoding="async" fetchpriority="high">
+        <img class="brand-logo-img brand-logo-dark" id="navLogoDark" src="logo-dark.png" alt="Dieticia" width="70" height="46" decoding="async">
         <span class="brand-fallback" aria-hidden="true">
-          <span class="brand-leaf">
-            <svg viewBox="0 0 24 24">
-              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/>
-              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
-            </svg>
-          </span>
+          <span class="brand-dot"></span>
           <span class="brand-wordmark">Dieticia</span>
         </span>
       </a>
 
-      <nav class="site-nav" aria-label="Navegación principal">
-        <ul class="nav-links">
-          <li><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
-          <li><a class="nav-link" href="#enfoque">Enfoque</a></li>
-          <li><a class="nav-link-blog" href="./blog/">Blog</a></li>
-          <li><a class="nav-link" href="#contacto">Contacto</a></li>
-        </ul>
-      </nav>
+      <div class="nav-right">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+            <li><a class="nav-link" href="#enfoque">Enfoque</a></li>
+            <li>
+              <a class="nav-link-blog" href="./blog/">
+                <span class="nav-blog-dot" aria-hidden="true"></span>
+                <span>Blog</span>
+              </a>
+            </li>
+            <li><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false">
+          <svg id="themeIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -951,7 +1081,10 @@
       <div class="wrap">
         <div class="blog-banner">
           <div>
-            <span class="blog-kicker">El corazón de dieticia.com</span>
+            <span class="blog-kicker">
+              <span class="blog-kicker-dot" aria-hidden="true"></span>
+              <span>El corazón de dieticia.com</span>
+            </span>
             <h2 class="section-title" id="blog-titulo">El blog de Dieticia</h2>
             <p class="blog-text">Donde viven los artículos: divulgación clara, seguridad alimentaria explicada sin tecnicismos y reflexiones para tomar mejores decisiones en la mesa.</p>
             <a class="btn-primary" href="./blog/">Ir a los artículos →</a>
@@ -959,7 +1092,7 @@
 
           <div class="blog-tags" aria-hidden="true">
             <div class="blog-topic">
-              <span class="blog-topic-dot icon-sage">
+              <span class="blog-topic-dot icon-sand">
                 <svg viewBox="0 0 24 24">
                   <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
                   <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
@@ -977,7 +1110,7 @@
               <span>Seguridad alimentaria sin tecnicismos</span>
             </div>
             <div class="blog-topic">
-              <span class="blog-topic-dot icon-butter">
+              <span class="blog-topic-dot icon-stone">
                 <svg viewBox="0 0 24 24">
                   <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/>
                   <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
@@ -1001,7 +1134,7 @@
 
         <div class="define-grid">
           <article class="define-card">
-            <div class="define-icon icon-sage" aria-hidden="true">
+            <div class="define-icon icon-sand" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <path d="M22 10L12 5 2 10l10 5 10-5z"/>
                 <path d="M6 12v5c3 3 9 3 12 0v-5"/>
@@ -1025,7 +1158,7 @@
           </article>
 
           <article class="define-card">
-            <div class="define-icon icon-butter" aria-hidden="true">
+            <div class="define-icon icon-stone" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                 <path d="M9 12l2 2 4-4"/>
@@ -1038,7 +1171,7 @@
       </div>
     </section>
 
-    <!-- Cualidades y forma de entender la nutrición (banda crema #F4F6EE, 2x2) -->
+    <!-- Cualidades y forma de entender la nutrición -->
     <section class="qualities-band" aria-labelledby="cualidades-titulo">
       <div class="wrap">
         <div class="qualities-header">
@@ -1049,7 +1182,7 @@
 
         <div class="qualities-grid">
           <article class="quality-card">
-            <div class="quality-badge icon-sage" aria-hidden="true">
+            <div class="quality-badge icon-sand" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <polyline points="20 6 9 17 4 12"/>
               </svg>
@@ -1073,7 +1206,7 @@
           </article>
 
           <article class="quality-card">
-            <div class="quality-badge icon-butter" aria-hidden="true">
+            <div class="quality-badge icon-stone" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <circle cx="11" cy="11" r="7"/>
                 <path d="M20 20l-3.5-3.5"/>
@@ -1086,7 +1219,7 @@
           </article>
 
           <article class="quality-card">
-            <div class="quality-badge icon-sage" aria-hidden="true">
+            <div class="quality-badge icon-sand" aria-hidden="true">
               <svg viewBox="0 0 24 24">
                 <path d="M12 20h9"/>
                 <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
@@ -1129,7 +1262,7 @@
 
             <a class="social-card" href="https://www.linkedin.com/in/leticiamedialdea/" target="_blank" rel="noopener noreferrer">
               <span class="social-left">
-                <span class="social-icon icon-sage" aria-hidden="true">
+                <span class="social-icon icon-stone" aria-hidden="true">
                   <svg viewBox="0 0 24 24">
                     <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
                   </svg>
@@ -1144,7 +1277,7 @@
 
             <a class="social-card" href="https://x.com/dieticiaonline" target="_blank" rel="noopener noreferrer">
               <span class="social-left">
-                <span class="social-icon icon-butter" aria-hidden="true">
+                <span class="social-icon icon-sand" aria-hidden="true">
                   <svg viewBox="0 0 24 24">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
                   </svg>
@@ -1171,6 +1304,46 @@
   </footer>
 
   <script>
+    // Selector de tema claro (por defecto) / oscuro persistido en localStorage
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    const themeColorMeta = document.getElementById('themeColorMeta');
+
+    const moonMarkup = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+    const sunMarkup = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>';
+
+    function applyTheme(theme) {
+      const isDark = theme === 'dark';
+      document.body.classList.toggle('dark-theme', isDark);
+      themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      themeIcon.innerHTML = isDark ? sunMarkup : moonMarkup;
+      if (themeColorMeta) themeColorMeta.content = isDark ? '#161716' : '#FAFAF7';
+    }
+
+    let initialTheme = 'light';
+    try {
+      initialTheme = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+    } catch {
+      initialTheme = document.body.classList.contains('dark-theme') ? 'dark' : 'light';
+    }
+    applyTheme(initialTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const nextTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
+      try {
+        localStorage.setItem('theme', nextTheme);
+      } catch {
+        // Ignorar restricciones de almacenamiento
+      }
+      applyTheme(nextTheme);
+    });
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'theme') {
+        applyTheme(e.newValue === 'dark' ? 'dark' : 'light');
+      }
+    });
+
     // Gestión limpia de fallback para la foto de Leticia y el logotipo
     const portraitImg = document.getElementById('portraitImg');
     const portraitFrame = document.getElementById('portraitFrame');
@@ -1191,12 +1364,12 @@
       }
     }
 
-    const navLogoImg = document.getElementById('navLogoImg');
+    const navLogoLight = document.getElementById('navLogoLight');
     const navBrand = document.getElementById('navBrand');
-    if (navLogoImg && navBrand) {
+    if (navLogoLight && navBrand) {
       const fallbackLogo = () => navBrand.classList.add('is-fallback');
-      if (navLogoImg.complete && navLogoImg.naturalWidth === 0) fallbackLogo();
-      else navLogoImg.addEventListener('error', fallbackLogo, { once: true });
+      if (navLogoLight.complete && navLogoLight.naturalWidth === 0) fallbackLogo();
+      else navLogoLight.addEventListener('error', fallbackLogo, { once: true });
     }
   </script>
 </body>
