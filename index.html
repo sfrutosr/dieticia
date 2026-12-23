@@ -1007,7 +1007,7 @@
   </style>
 </head>
 <body>
-  <script>(function(){try{if(localStorage.getItem('dieticia-theme')==='dark'){document.body.classList.add('dark-theme');}}catch(e){}})();</script>
+  <script>(function(){try{if(localStorage.getItem('dieticia-theme-v2')==='dark'){document.body.classList.add('dark-theme');}else{localStorage.removeItem('pref-theme');}}catch(e){}})();</script>
 
   <!-- Cabecera de navegación limpia -->
   <header class="site-header">
@@ -1320,7 +1320,7 @@
       if (themeColorMeta) themeColorMeta.content = isDark ? '#161716' : '#FAFAF7';
     }
 
-    const THEME_KEY = 'dieticia-theme';
+    const THEME_KEY = 'dieticia-theme-v2';
 
     function getSavedTheme() {
       try {

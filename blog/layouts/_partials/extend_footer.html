@@ -1,12 +1,12 @@
 <script>
   (function () {
-    var KEY = "dieticia-theme";
-    var btn = document.getElementById("theme-toggle");
+    var KEY = "dieticia-theme-v2";
 
     function applyBlogTheme(theme) {
       var isDark = theme === "dark";
       var value = isDark ? "dark" : "light";
       document.documentElement.dataset.theme = value;
+      var btn = document.getElementById("theme-toggle");
       if (btn) btn.setAttribute("aria-pressed", isDark ? "true" : "false");
       var meta = document.querySelector('meta[name="theme-color"]');
       if (meta) meta.content = isDark ? "#161716" : "#FAFAF7";
@@ -24,15 +24,26 @@
       }
     }
 
-    if (btn) {
-      btn.setAttribute("aria-label", "Cambiar entre modo claro y oscuro");
-      btn.removeAttribute("title");
-      btn.setAttribute("aria-pressed", document.documentElement.dataset.theme === "dark" ? "true" : "false");
-      btn.addEventListener("click", function (e) {
-        e.stopImmediatePropagation();
-        var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-        applyBlogTheme(next);
-      }, true);
+    function initThemeToggle() {
+      var oldBtn = document.getElementById("theme-toggle");
+      if (oldBtn && oldBtn.parentNode) {
+        // Reemplazamos el botón para eliminar el listener duplicado de PaperMod
+        var btn = oldBtn.cloneNode(true);
+        oldBtn.parentNode.replaceChild(btn, oldBtn);
+        btn.setAttribute("aria-label", "Cambiar entre modo claro y oscuro");
+        btn.removeAttribute("title");
+        btn.addEventListener("click", function () {
+          var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          applyBlogTheme(next);
+        });
+      }
+      applyBlogTheme(readSavedTheme());
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initThemeToggle);
+    } else {
+      initThemeToggle();
     }
 
     window.addEventListener("storage", function (e) {

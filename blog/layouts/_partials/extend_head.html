@@ -5,7 +5,7 @@
   (function () {
     var active = "light";
     try {
-      active = localStorage.getItem("dieticia-theme") === "dark" ? "dark" : "light";
+      active = localStorage.getItem("dieticia-theme-v2") === "dark" ? "dark" : "light";
       localStorage.setItem("pref-theme", active);
     } catch (e) {}
     document.documentElement.dataset.theme = active;
