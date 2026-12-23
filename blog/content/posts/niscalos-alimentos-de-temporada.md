@@ -18,7 +18,7 @@ tags:
   - "robellón"
   - "setas"
 cover:
-  image: "/blog/images/2020/11/ee02015a-b4fe-4014-b2e5-7cc2dfd68c1e-1024x649.jpg"
+  image: "images/2020/11/ee02015a-b4fe-4014-b2e5-7cc2dfd68c1e-1024x649.jpg"
   alt: "Níscalos. Alimentos de temporada"
   hiddenInSingle: true
 ---

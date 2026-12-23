@@ -18,7 +18,7 @@ tags:
   - "vinagretas"
   - "vinagretas para ensaladas"
 cover:
-  image: "/blog/images/2021/06/olive-oil-968657_1920-2-1024x683.jpg"
+  image: "images/2021/06/olive-oil-968657_1920-2-1024x683.jpg"
   alt: "Vinagretas  y aderezos saludables para ensaladas"
   hiddenInSingle: true
 ---

@@ -12,7 +12,7 @@ tags:
   - "el cacao"
   - "theobroma cacao"
 cover:
-  image: "/blog/images/2021/02/DSCN1337-1024x768.jpg"
+  image: "images/2021/02/DSCN1337-1024x768.jpg"
   alt: "El cacao"
   hiddenInSingle: true
 ---

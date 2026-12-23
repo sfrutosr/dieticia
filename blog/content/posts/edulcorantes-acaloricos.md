@@ -14,7 +14,7 @@ tags:
   - "edulcorantes"
   - "endulzante"
 cover:
-  image: "/blog/images/2021/06/sugar-6083443_1920-1024x663.jpg"
+  image: "images/2021/06/sugar-6083443_1920-1024x663.jpg"
   alt: "Edulcorantes acalóricos"
   hiddenInSingle: true
 ---

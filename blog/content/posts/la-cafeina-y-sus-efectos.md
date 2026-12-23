@@ -15,7 +15,7 @@ tags:
   - "refrescos energéticos"
   - "té"
 cover:
-  image: "/blog/images/2021/03/cafeina-1024x768.jpeg"
+  image: "images/2021/03/cafeina-1024x768.jpeg"
   alt: "La cafeína y sus efectos"
   hiddenInSingle: true
 ---

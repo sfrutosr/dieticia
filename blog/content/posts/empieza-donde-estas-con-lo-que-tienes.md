@@ -14,7 +14,7 @@ tags:
   - "hábitos alimentarios"
   - "pequeños cambios"
 cover:
-  image: "/blog/images/2026/06/Pequenos-cambios-1024x683.png"
+  image: "images/2026/06/Pequenos-cambios-1024x683.png"
   alt: "Empieza donde estás, con lo que tienes"
   hiddenInSingle: true
 ---

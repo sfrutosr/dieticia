@@ -13,7 +13,7 @@ tags:
   - "fruta"
   - "Frutas de temporada"
 cover:
-  image: "/blog/images/2021/05/pexels-taryn-elliott-6314299-684x1024.jpg"
+  image: "images/2021/05/pexels-taryn-elliott-6314299-684x1024.jpg"
   alt: "Cerezas. Alimento de temporada."
   hiddenInSingle: true
 ---

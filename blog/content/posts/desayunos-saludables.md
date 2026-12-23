@@ -16,7 +16,7 @@ tags:
   - "recetas"
   - "recetas de desayunos"
 cover:
-  image: "/blog/images/2021/05/pexels-jill-burrow-6758087-683x1024.jpg"
+  image: "images/2021/05/pexels-jill-burrow-6758087-683x1024.jpg"
   alt: "Desayunos saludables"
   hiddenInSingle: true
 ---

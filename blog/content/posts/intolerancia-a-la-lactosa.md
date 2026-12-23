@@ -13,7 +13,7 @@ tags:
   - "productos lácteos"
   - "productos sin lactosa"
 cover:
-  image: "/blog/images/2020/09/glass-1379877_1920-1024x683.jpg"
+  image: "images/2020/09/glass-1379877_1920-1024x683.jpg"
   alt: "Intolerancia a la lactosa"
   hiddenInSingle: true
 ---

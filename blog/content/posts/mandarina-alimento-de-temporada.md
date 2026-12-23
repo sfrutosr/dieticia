@@ -15,7 +15,7 @@ tags:
   - "mandarina"
   - "mandarinas"
 cover:
-  image: "/blog/images/2021/10/tangerines-g9a2c3f6fb_1920-1024x683.jpg"
+  image: "images/2021/10/tangerines-g9a2c3f6fb_1920-1024x683.jpg"
   alt: "Mandarina. Alimento de temporada"
   hiddenInSingle: true
 ---

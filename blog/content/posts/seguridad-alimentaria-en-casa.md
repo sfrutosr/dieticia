@@ -16,7 +16,7 @@ tags:
   - "seguridad alimentaria en casa"
   - "toxinfecciones alimentarias"
 cover:
-  image: "/blog/images/2021/06/pexels-geraud-pfeiffer-6605785-698x1024.jpg"
+  image: "images/2021/06/pexels-geraud-pfeiffer-6605785-698x1024.jpg"
   alt: "Seguridad alimentaria en casa"
   hiddenInSingle: true
 ---

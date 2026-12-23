@@ -12,7 +12,7 @@ tags:
   - "preparativos de Navidad"
   - "programación de menús"
 cover:
-  image: "/blog/images/2021/12/pexels-brett-sayles-1708601-1024x683.jpg"
+  image: "images/2021/12/pexels-brett-sayles-1708601-1024x683.jpg"
   alt: "¿El menú navideño te quita el sueño?"
   hiddenInSingle: true
 ---

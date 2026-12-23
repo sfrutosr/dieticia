@@ -13,7 +13,7 @@ tags:
   - "fruta de verano"
   - "melón"
 cover:
-  image: "/blog/images/2021/08/pexels-alleksana-4051439-1-edited-scaled.jpg"
+  image: "images/2021/08/pexels-alleksana-4051439-1-edited-scaled.jpg"
   alt: "El melón. Alimento de temporada"
   hiddenInSingle: true
 ---

@@ -14,7 +14,7 @@ tags:
   - "tapeo"
   - "verano"
 cover:
-  image: "/blog/images/2021/07/old-town-936173_1920-1024x768.jpg"
+  image: "images/2021/07/old-town-936173_1920-1024x768.jpg"
   alt: "Nos vamos de tapeo"
   hiddenInSingle: true
 ---

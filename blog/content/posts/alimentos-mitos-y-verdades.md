@@ -18,7 +18,7 @@ tags:
   - "preguntas"
   - "preguntas frecuentes"
 cover:
-  image: "/blog/images/2020/08/jess-bailey-ycTvvg1mPU4-unsplash-1024x768.jpg"
+  image: "images/2020/08/jess-bailey-ycTvvg1mPU4-unsplash-1024x768.jpg"
   alt: "Alimentos, mitos y verdades (I)"
   hiddenInSingle: true
 ---

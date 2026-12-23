@@ -12,7 +12,7 @@ tags:
   - "productos lácteos"
   - "productos sin lactosa"
 cover:
-  image: "/blog/images/2020/10/milk-1887234_1920-732x1024.jpg"
+  image: "images/2020/10/milk-1887234_1920-732x1024.jpg"
   alt: "Consumo de alimentos sin lactosa"
   hiddenInSingle: true
 ---

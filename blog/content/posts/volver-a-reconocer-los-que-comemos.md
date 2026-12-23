@@ -16,7 +16,7 @@ tags:
   - "ingredientes saludables"
   - "precocinados"
 cover:
-  image: "/blog/images/2026/05/fingers-pollo-1024x683.png"
+  image: "images/2026/05/fingers-pollo-1024x683.png"
   alt: "Volver a reconocer lo que comemos"
   hiddenInSingle: true
 ---

@@ -14,7 +14,7 @@ tags:
   - "fruta"
   - "granada"
 cover:
-  image: "/blog/images/2020/12/WhatsApp-Image-2020-12-07-at-18.11.03-1024x703.jpeg"
+  image: "images/2020/12/WhatsApp-Image-2020-12-07-at-18.11.03-1024x703.jpeg"
   alt: "La granada. Alimento de temporada"
   hiddenInSingle: true
 ---

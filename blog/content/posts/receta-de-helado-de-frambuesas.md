@@ -17,7 +17,7 @@ tags:
   - "merienda sana"
   - "verano"
 cover:
-  image: "/blog/images/2020/09/IMG_4806-2-1-1024x575.jpg"
+  image: "images/2020/09/IMG_4806-2-1-1024x575.jpg"
   alt: "Receta de helado de frambuesas"
   hiddenInSingle: true
 ---

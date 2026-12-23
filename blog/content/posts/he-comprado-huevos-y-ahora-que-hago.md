@@ -14,7 +14,7 @@ tags:
   - "manipulación de los alimentos"
   - "manipulación del huevo"
 cover:
-  image: "/blog/images/2021/06/pexels-jane-d-793785-1024x602.jpg"
+  image: "images/2021/06/pexels-jane-d-793785-1024x602.jpg"
   alt: "He comprado huevos y ahora ¿Qué hago?"
   hiddenInSingle: true
 ---

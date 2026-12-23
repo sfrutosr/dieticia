@@ -17,7 +17,7 @@ tags:
   - "productos congelados"
   - "tipos de congelador"
 cover:
-  image: "/blog/images/2021/04/berries-919006_1920-1024x683.jpg"
+  image: "images/2021/04/berries-919006_1920-1024x683.jpg"
   alt: "La congelación de los alimentos (Parte II)"
   hiddenInSingle: true
 ---

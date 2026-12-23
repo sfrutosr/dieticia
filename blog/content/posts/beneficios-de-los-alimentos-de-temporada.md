@@ -13,7 +13,7 @@ tags:
   - "Alimentos de temporada"
   - "Alimentos frescos"
 cover:
-  image: "/blog/images/2020/08/cesta-llena-verduras_1112-316.jpg"
+  image: "images/2020/08/cesta-llena-verduras_1112-316.jpg"
   alt: "Beneficios de los alimentos de temporada"
   hiddenInSingle: true
 ---

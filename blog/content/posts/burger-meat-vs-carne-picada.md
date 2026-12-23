@@ -11,7 +11,7 @@ tags:
   - "carne picada"
   - "hamburgesa"
 cover:
-  image: "/blog/images/2020/10/meat-5586849_1920-1-1024x683.jpg"
+  image: "images/2020/10/meat-5586849_1920-1-1024x683.jpg"
   alt: "Burger meat vs carne picada"
   hiddenInSingle: true
 ---

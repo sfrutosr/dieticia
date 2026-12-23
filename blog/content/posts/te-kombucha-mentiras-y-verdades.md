@@ -14,7 +14,7 @@ tags:
   - "té fermentado"
   - "té kombucha"
 cover:
-  image: "/blog/images/2021/08/kombucha-1074594_1920-768x1024.jpg"
+  image: "images/2021/08/kombucha-1074594_1920-768x1024.jpg"
   alt: "Té Kombucha. Mentiras y verdades."
   hiddenInSingle: true
 ---

@@ -17,7 +17,7 @@ tags:
   - "espárragos trigueros"
   - "verdura de temporada"
 cover:
-  image: "/blog/images/2021/04/pexels-karolina-grabowska-4397793-1024x683.jpg"
+  image: "images/2021/04/pexels-karolina-grabowska-4397793-1024x683.jpg"
   alt: "Espárragos. Alimentos de temporada."
   hiddenInSingle: true
 ---

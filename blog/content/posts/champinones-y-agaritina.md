@@ -13,7 +13,7 @@ tags:
   - "champiñones"
   - "champiñones y agaritina"
 cover:
-  image: "/blog/images/2021/01/champinones_2-removebg-preview-1.png"
+  image: "images/2021/01/champinones_2-removebg-preview-1.png"
   alt: "Champiñones y agaritina"
   hiddenInSingle: true
 ---

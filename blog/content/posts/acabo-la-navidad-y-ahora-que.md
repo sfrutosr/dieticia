@@ -12,7 +12,7 @@ tags:
   - "alimentación post navideña"
   - "alimentación saludable"
 cover:
-  image: "/blog/images/2021/01/4adc650c-d18a-4a1b-bf74-b61a8275a38b-819x1024.jpg"
+  image: "images/2021/01/4adc650c-d18a-4a1b-bf74-b61a8275a38b-819x1024.jpg"
   alt: "Acabó la Navidad. ¿Y ahora qué?"
   hiddenInSingle: true
 ---

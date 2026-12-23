@@ -13,7 +13,7 @@ tags:
   - "desayunos"
   - "hay que desayunar"
 cover:
-  image: "/blog/images/2026/07/FD45F09F-55DD-4920-9676-8977D9BAB736-1024x683.png"
+  image: "images/2026/07/FD45F09F-55DD-4920-9676-8977D9BAB736-1024x683.png"
   alt: "¿Y si el desayuno dependiera de ti?"
   hiddenInSingle: true
 ---

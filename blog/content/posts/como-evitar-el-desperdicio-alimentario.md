@@ -15,7 +15,7 @@ tags:
   - "programación de menús"
   - "refrigeración"
 cover:
-  image: "/blog/images/2020/12/Captura-de-pantalla-2020-12-21-103820.jpg"
+  image: "images/2020/12/Captura-de-pantalla-2020-12-21-103820.jpg"
   alt: "Cómo evitar el desperdicio alimentario"
   hiddenInSingle: true
 ---

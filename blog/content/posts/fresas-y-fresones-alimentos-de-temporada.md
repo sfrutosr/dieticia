@@ -16,7 +16,7 @@ tags:
   - "Frutas de temporada"
   - "postres"
 cover:
-  image: "/blog/images/2021/03/wild-19125_1280-1024x843.jpg"
+  image: "images/2021/03/wild-19125_1280-1024x843.jpg"
   alt: "Fresas y fresones. Alimentos de temporada."
   hiddenInSingle: true
 ---

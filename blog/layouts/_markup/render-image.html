@@ -1,0 +1,7 @@
+{{- $dest := .Destination -}}
+{{- if hasPrefix $dest "/blog/" -}}
+  {{- $dest = strings.TrimPrefix "/blog/" $dest | relURL -}}
+{{- else if not (or (hasPrefix $dest "http://") (hasPrefix $dest "https://") (hasPrefix $dest "data:") (hasPrefix $dest "/")) -}}
+  {{- $dest = $dest | relURL -}}
+{{- end -}}
+<img loading="lazy" decoding="async" src="{{ $dest | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>

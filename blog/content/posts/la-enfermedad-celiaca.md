@@ -17,7 +17,7 @@ tags:
   - "gluten"
   - "trigo"
 cover:
-  image: "/blog/images/2020/12/agriculture-2549245_1920-1024x683.jpg"
+  image: "images/2020/12/agriculture-2549245_1920-1024x683.jpg"
   alt: "La enfermedad Celiaca"
   hiddenInSingle: true
 ---

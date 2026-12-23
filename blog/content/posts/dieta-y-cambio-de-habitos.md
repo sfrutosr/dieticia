@@ -14,7 +14,7 @@ tags:
   - "mejorar la alimentación"
   - "objetivo a largo plazo"
 cover:
-  image: "/blog/images/2022/02/70B2BA90-3EE4-474E-9C4A-538F984ED629-1024x1024.png"
+  image: "images/2022/02/70B2BA90-3EE4-474E-9C4A-538F984ED629-1024x1024.png"
   alt: "No necesitas cambiar toda tu alimentación para comer mejor"
   hiddenInSingle: true
 ---

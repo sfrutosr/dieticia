@@ -12,7 +12,7 @@ tags:
   - "Cocinado de los alimentos"
   - "freidora de aire"
 cover:
-  image: "/blog/images/2025/03/IMG_1493-edited-1-scaled.jpeg"
+  image: "images/2025/03/IMG_1493-edited-1-scaled.jpeg"
   alt: "Por qué uso freidora de aire y que no haría con ella"
   hiddenInSingle: true
 ---

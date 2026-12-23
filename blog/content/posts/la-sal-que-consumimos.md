@@ -13,7 +13,7 @@ tags:
   - "sal"
   - "sal añadida"
 cover:
-  image: "/blog/images/2021/04/pexels-cottonbro-3298777-684x1024.jpg"
+  image: "images/2021/04/pexels-cottonbro-3298777-684x1024.jpg"
   alt: "La sal que consumimos"
   hiddenInSingle: true
 ---

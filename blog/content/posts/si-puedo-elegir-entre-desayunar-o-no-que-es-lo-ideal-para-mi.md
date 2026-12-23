@@ -12,7 +12,7 @@ tags:
   - "desayunos"
   - "desayunos saludables"
 cover:
-  image: "/blog/images/2026/08/Ejemplos-desayuno-1024x1024.png"
+  image: "images/2026/08/Ejemplos-desayuno-1024x1024.png"
   alt: "Si puedo elegir entre desayunar o no, ¿qué es lo ideal para mí?"
   hiddenInSingle: true
 ---

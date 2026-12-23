@@ -37,12 +37,17 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Build Hugo blog into _site/blog
-        run: hugo --source blog --destination ../_site/blog --minify
-
-      - name: Copy static homepage assets into _site root
+      - name: Build Hugo blog into blog/public
         run: |
-          mkdir -p _site
+          BLOG_BASE_URL="${{ steps.pages.outputs.base_url }}/blog/"
+          echo "Building Hugo with baseURL=$BLOG_BASE_URL"
+          hugo --source blog --destination public --baseURL "$BLOG_BASE_URL" --minify --gc
+
+      - name: Assemble _site (homepage root + blog/public into _site/blog)
+        run: |
+          rm -rf _site
+          mkdir -p _site/blog
+          cp -r blog/public/. _site/blog/
           cp index.html _site/
           for asset in leticia.jpg logo.png logo-dark.png logo.jpg favicon.png CNAME; do
             if [ -f "$asset" ]; then
@@ -50,6 +55,9 @@ jobs:
             fi
           done
           touch _site/.nojekyll
+          test -f _site/index.html
+          test -f _site/blog/index.html
+          echo "Verified _site/index.html and _site/blog/index.html exist"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

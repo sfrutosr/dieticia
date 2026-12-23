@@ -18,7 +18,7 @@ tags:
   - "pimientos del piquillo rellenos"
   - "recomendaciones navideñas"
 cover:
-  image: "/blog/images/2020/12/menu-completo-768x1024.jpeg"
+  image: "images/2020/12/menu-completo-768x1024.jpeg"
   alt: "Menú y consejos navideños"
   hiddenInSingle: true
 ---

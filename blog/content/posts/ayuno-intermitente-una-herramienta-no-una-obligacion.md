@@ -13,7 +13,7 @@ tags:
   - "ayuno intermitente"
   - "desayunos"
 cover:
-  image: "/blog/images/2026/08/3E8DE912-E2AB-48C7-BAF3-187606A11A3D-819x1024.png"
+  image: "images/2026/08/3E8DE912-E2AB-48C7-BAF3-187606A11A3D-819x1024.png"
   alt: "Ayuno intermitente: una herramienta, no una obligación"
   hiddenInSingle: true
 ---

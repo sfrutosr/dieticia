@@ -13,7 +13,7 @@ tags:
   - "seguridad alimentaria"
   - "seguridad en un picnic"
 cover:
-  image: "/blog/images/2021/05/bench-2178847_1920-1024x683.jpg"
+  image: "images/2021/05/bench-2178847_1920-1024x683.jpg"
   alt: "Cómo organizar un picnic"
   hiddenInSingle: true
 ---

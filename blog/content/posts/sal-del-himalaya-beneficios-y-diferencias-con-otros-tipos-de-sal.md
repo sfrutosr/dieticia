@@ -16,7 +16,7 @@ tags:
   - "sal refinada"
   - "tipos de sal"
 cover:
-  image: "/blog/images/2020/11/salt-1778597_1920-1024x683.jpg"
+  image: "images/2020/11/salt-1778597_1920-1024x683.jpg"
   alt: "Sal del Himalaya. Beneficios y diferencias con otros tipos de sal"
   hiddenInSingle: true
 ---

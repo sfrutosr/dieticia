@@ -15,7 +15,7 @@ tags:
   - "ingredientes de los productos"
   - "valor nutricional"
 cover:
-  image: "/blog/images/2021/10/pexels-かわい-サムライ-8373506-1024x676.jpg"
+  image: "images/2021/10/pexels-かわい-サムライ-8373506-1024x676.jpg"
   alt: "Aprende sobre el etiquetado de los alimentos"
   hiddenInSingle: true
 ---

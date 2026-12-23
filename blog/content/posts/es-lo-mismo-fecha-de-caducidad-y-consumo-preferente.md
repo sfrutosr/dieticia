@@ -12,7 +12,7 @@ tags:
   - "fecha de caducidad secundaria"
   - "fecha de consumo preferente"
 cover:
-  image: "/blog/images/2021/02/pexels-pixabay-39396-1-1024x772.jpg"
+  image: "images/2021/02/pexels-pixabay-39396-1-1024x772.jpg"
   alt: "¿Es lo mismo fecha de caducidad y consumo preferente?"
   hiddenInSingle: true
 ---

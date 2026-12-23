@@ -13,7 +13,7 @@ tags:
   - "comida de aprovechamiento"
   - "pipas de calabaza"
 cover:
-  image: "/blog/images/2020/10/pumpkin-seeds-1082047_1920-1024x576.jpg"
+  image: "images/2020/10/pumpkin-seeds-1082047_1920-1024x576.jpg"
   alt: "Pipas de calabaza. Comida de aprovechamiento."
   hiddenInSingle: true
 ---

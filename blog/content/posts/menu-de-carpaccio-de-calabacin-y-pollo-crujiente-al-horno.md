@@ -17,7 +17,7 @@ tags:
   - "nutrición"
   - "receta"
 cover:
-  image: "/blog/images/2020/09/carpaccio-calabacin-1024x575.jpg"
+  image: "images/2020/09/carpaccio-calabacin-1024x575.jpg"
   alt: "Menú de carpaccio de calabacín y pollo crujiente al horno"
   hiddenInSingle: true
 ---

@@ -15,7 +15,7 @@ tags:
   - "uva negra"
   - "uvas"
 cover:
-  image: "/blog/images/2021/09/IMG_20210812_122854_Bokeh-768x1024.jpg"
+  image: "images/2021/09/IMG_20210812_122854_Bokeh-768x1024.jpg"
   alt: "Las uvas. Alimento de temporada."
   hiddenInSingle: true
 ---

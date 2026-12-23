@@ -13,7 +13,7 @@ tags:
   - "endibia"
   - "endivia"
 cover:
-  image: "/blog/images/2021/02/Endivias-de-lado-recorte-788x1024.jpeg"
+  image: "images/2021/02/Endivias-de-lado-recorte-788x1024.jpeg"
   alt: "La endivia"
   hiddenInSingle: true
 ---

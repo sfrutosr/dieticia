@@ -16,7 +16,7 @@ tags:
   - "Lombarda"
   - "verdura de navidad"
 cover:
-  image: "/blog/images/2021/01/vegetable-4357041_1920-1024x683.jpg"
+  image: "images/2021/01/vegetable-4357041_1920-1024x683.jpg"
   alt: "Col lombarda, la verdura navideña que nos acompaña todo el año."
   hiddenInSingle: true
 ---

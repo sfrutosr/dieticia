@@ -12,7 +12,7 @@ tags:
   - "pasas"
   - "uvas pasas"
 cover:
-  image: "/blog/images/2021/09/raisin-2772204_1920-1024x576.jpg"
+  image: "images/2021/09/raisin-2772204_1920-1024x576.jpg"
   alt: "Las uvas pasas. Todo lo que necesitas saber sobre ellas."
   hiddenInSingle: true
 ---

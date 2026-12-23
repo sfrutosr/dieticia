@@ -14,7 +14,7 @@ tags:
   - "Alimentos de temporada"
   - "nueces"
 cover:
-  image: "/blog/images/2020/10/walnuts-1891141_1920-1024x555.jpg"
+  image: "images/2020/10/walnuts-1891141_1920-1024x555.jpg"
   alt: "Las nueces. Alimento de temporada"
   hiddenInSingle: true
 ---

@@ -17,7 +17,7 @@ tags:
   - "suplementos vitamínicos"
   - "verdades"
 cover:
-  image: "/blog/images/2020/11/eye-15699_1920-683x1024.jpg"
+  image: "images/2020/11/eye-15699_1920-683x1024.jpg"
   alt: "Alimentos, mitos y verdades (II)"
   hiddenInSingle: true
 ---

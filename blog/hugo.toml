@@ -1,4 +1,5 @@
 baseURL = "https://dieticia.com/blog/"
+canonifyURLs = false
 locale = "es-es"
 defaultContentLanguage = "es"
 title = "Blog de Dieticia"

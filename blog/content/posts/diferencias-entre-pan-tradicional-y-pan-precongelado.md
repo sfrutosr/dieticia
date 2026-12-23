@@ -12,7 +12,7 @@ tags:
   - "pan precongelado"
   - "pan tradicional"
 cover:
-  image: "/blog/images/2021/01/bread-691467_1920-1024x768.jpg"
+  image: "images/2021/01/bread-691467_1920-1024x768.jpg"
   alt: "Diferencias entre pan tradicional y pan precongelado"
   hiddenInSingle: true
 ---

@@ -13,7 +13,7 @@ tags:
   - "champán"
   - "diferencias entre el cava y el champán"
 cover:
-  image: "/blog/images/2020/12/pexels-cottonbro-3171770-684x1024.jpg"
+  image: "images/2020/12/pexels-cottonbro-3171770-684x1024.jpg"
   alt: "¿Cava o Champán?"
   hiddenInSingle: true
 ---

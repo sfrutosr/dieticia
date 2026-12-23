@@ -15,7 +15,7 @@ tags:
   - "planning de menús"
   - "planning semanal"
 cover:
-  image: "/blog/images/2023/09/20230920_173437_0000-1024x576.png"
+  image: "images/2023/09/20230920_173437_0000-1024x576.png"
   alt: "Planning de menú semanal"
   hiddenInSingle: true
 ---

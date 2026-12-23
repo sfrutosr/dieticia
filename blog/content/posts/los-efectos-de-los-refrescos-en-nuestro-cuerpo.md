@@ -14,7 +14,7 @@ tags:
   - "Refrescos"
   - "Refrescos light"
 cover:
-  image: "/blog/images/2020/09/soft-drink-4280835_1920-1024x683.jpg"
+  image: "images/2020/09/soft-drink-4280835_1920-1024x683.jpg"
   alt: "Los efectos de los refrescos en nuestro cuerpo"
   hiddenInSingle: true
 ---

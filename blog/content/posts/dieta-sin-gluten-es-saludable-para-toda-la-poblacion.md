@@ -17,7 +17,7 @@ tags:
   - "intolerancia alimentaria"
   - "sin gluten"
 cover:
-  image: "/blog/images/2021/01/image.png"
+  image: "images/2021/01/image.png"
   alt: "Alimentación sin gluten. ¿Es saludable para toda la población?"
   hiddenInSingle: true
 ---

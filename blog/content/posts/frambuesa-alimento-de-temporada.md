@@ -15,7 +15,7 @@ tags:
   - "fruta de temporada"
   - "sangüeso"
 cover:
-  image: "/blog/images/2021/07/raspberries-1756784_1920-1024x683.jpg"
+  image: "images/2021/07/raspberries-1756784_1920-1024x683.jpg"
   alt: "Frambuesa. Alimento de temporada."
   hiddenInSingle: true
 ---

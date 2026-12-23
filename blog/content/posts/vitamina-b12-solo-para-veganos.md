@@ -18,7 +18,7 @@ tags:
   - "vitamina"
   - "vitamina B12"
 cover:
-  image: "/blog/images/2021/03/pexels-alex-green-5699524-1024x670.jpg"
+  image: "images/2021/03/pexels-alex-green-5699524-1024x670.jpg"
   alt: "Vitamina B12 ¿sólo para veganos?"
   hiddenInSingle: true
 ---

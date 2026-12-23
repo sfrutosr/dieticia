@@ -13,7 +13,7 @@ tags:
   - "recetas de Navidad"
   - "recetas navideñas"
 cover:
-  image: "/blog/images/2021/12/IMG_20211206_201919-2-859x1024.jpg"
+  image: "images/2021/12/IMG_20211206_201919-2-859x1024.jpg"
   alt: "Menú navideño"
   hiddenInSingle: true
 ---

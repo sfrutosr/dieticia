@@ -13,7 +13,7 @@ tags:
   - "refrigeración"
   - "refrigeración de los alimentos"
 cover:
-  image: "/blog/images/2021/05/pexels-daria-shevtsova-1458687-683x1024.jpg"
+  image: "images/2021/05/pexels-daria-shevtsova-1458687-683x1024.jpg"
   alt: "Refrigeración de los alimentos"
   hiddenInSingle: true
 ---

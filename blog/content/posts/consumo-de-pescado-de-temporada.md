@@ -16,7 +16,7 @@ tags:
   - "marisco"
   - "pescado"
 cover:
-  image: "/blog/images/2020/09/lance-anderson-G2SDLsJp3rg-unsplash-1024x683.jpg"
+  image: "images/2020/09/lance-anderson-G2SDLsJp3rg-unsplash-1024x683.jpg"
   alt: "Consumo de pescado de temporada"
   hiddenInSingle: true
 ---

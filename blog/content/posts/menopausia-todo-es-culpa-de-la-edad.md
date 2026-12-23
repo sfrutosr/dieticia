@@ -12,7 +12,7 @@ tags:
   - "etapas vitales"
   - "menopausia"
 cover:
-  image: "/blog/images/2025/05/pexels-cottonbro-8102624-1024x683.jpg"
+  image: "images/2025/05/pexels-cottonbro-8102624-1024x683.jpg"
   alt: "Menopausia ¿todo es culpa de la edad?"
   hiddenInSingle: true
 ---

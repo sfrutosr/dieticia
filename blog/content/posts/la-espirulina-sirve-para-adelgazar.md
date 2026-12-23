@@ -9,7 +9,7 @@ categories:
 tags:
   - "Suplementación"
 cover:
-  image: "/blog/images/2023/01/spirulina-gb92f08480_1920-1024x683.jpg"
+  image: "images/2023/01/spirulina-gb92f08480_1920-1024x683.jpg"
   alt: "¿La espirulina sirve para adelgazar?"
   hiddenInSingle: true
 ---

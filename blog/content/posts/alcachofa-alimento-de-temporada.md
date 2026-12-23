@@ -12,7 +12,7 @@ tags:
   - "Alimento de temporada"
   - "verdura de temporada"
 cover:
-  image: "/blog/images/2021/05/artichoke-1393453_1920-1024x767.jpg"
+  image: "images/2021/05/artichoke-1393453_1920-1024x767.jpg"
   alt: "Alcachofa. Alimento de temporada"
   hiddenInSingle: true
 ---

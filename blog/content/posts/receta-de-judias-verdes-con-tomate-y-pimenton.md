@@ -14,7 +14,7 @@ tags:
   - "judías verdes con tomate y pimentón"
   - "recetas"
 cover:
-  image: "/blog/images/2020/11/5fcef29e-8974-448d-95de-d79d5ac2c1d8-893x1024.jpg"
+  image: "images/2020/11/5fcef29e-8974-448d-95de-d79d5ac2c1d8-893x1024.jpg"
   alt: "Receta de judías verdes con tomate y pimentón"
   hiddenInSingle: true
 ---

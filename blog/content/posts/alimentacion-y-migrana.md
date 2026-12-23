@@ -13,7 +13,7 @@ tags:
   - "dolor de cabeza"
   - "Migraña"
 cover:
-  image: "/blog/images/2021/02/migrana-770x1024.jpg"
+  image: "images/2021/02/migrana-770x1024.jpg"
   alt: "Alimentación y migraña"
   hiddenInSingle: true
 ---

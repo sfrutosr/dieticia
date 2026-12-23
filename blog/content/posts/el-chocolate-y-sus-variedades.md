@@ -13,7 +13,7 @@ tags:
   - "tipos de chocolate"
   - "variedades de chocolate"
 cover:
-  image: "/blog/images/2021/03/pexels-vie-studio-6167337-1024x683.jpg"
+  image: "images/2021/03/pexels-vie-studio-6167337-1024x683.jpg"
   alt: "El chocolate y sus variedades"
   hiddenInSingle: true
 ---

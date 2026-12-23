@@ -12,7 +12,7 @@ tags:
   - "congelación"
   - "Conservación de alimentos"
 cover:
-  image: "/blog/images/2021/04/ice-cubes-3506781_1920-1024x683.jpg"
+  image: "images/2021/04/ice-cubes-3506781_1920-1024x683.jpg"
   alt: "La Congelación de los Alimentos (Parte I)"
   hiddenInSingle: true
 ---
