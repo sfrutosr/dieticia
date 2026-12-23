@@ -1,7 +1,7 @@
 /* Coherencia visual con la portada neutra y cálida de dieticia.com */
 :root,
 :root[data-theme="light"] {
-  color-scheme: light;
+  color-scheme: only light;
   --theme: #FAFAF7;
   --entry: #FFFFFF;
   --primary: #1F2328;

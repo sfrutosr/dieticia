@@ -10,6 +10,8 @@
       if (btn) btn.setAttribute("aria-pressed", isDark ? "true" : "false");
       var meta = document.querySelector('meta[name="theme-color"]');
       if (meta) meta.content = isDark ? "#161716" : "#FAFAF7";
+      var cs = document.getElementById("colorSchemeMeta");
+      if (cs) cs.content = isDark ? "dark" : "only light";
       try {
         localStorage.setItem(KEY, value);
         localStorage.setItem("pref-theme", value);

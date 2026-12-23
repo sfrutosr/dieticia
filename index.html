@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" id="colorSchemeMeta" content="only light">
+  <meta name="darkreader-lock">
   <meta name="theme-color" id="themeColorMeta" content="#FAFAF7">
   <title>Leticia Medialdea · Dieticia — Nutrición, Seguridad Alimentaria y Blog</title>
   <meta name="description" content="Leticia Medialdea: más de veinte años conviviendo con la nutrición, la seguridad alimentaria y las cocinas colectivas. Un cuaderno abierto con criterio, calma y artículos útiles sobre cómo comemos.">
@@ -35,7 +37,7 @@
 
   <style>
     :root {
-      color-scheme: light;
+      color-scheme: only light;
       --bg-main: #FAFAF7;
       --bg-header: rgba(250, 250, 247, 0.96);
       --bg-band: #F3F2EE;
@@ -1308,6 +1310,7 @@
     const themeToggle = document.getElementById('themeToggle');
     const themeIcon = document.getElementById('themeIcon');
     const themeColorMeta = document.getElementById('themeColorMeta');
+    const colorSchemeMeta = document.getElementById('colorSchemeMeta');
 
     const moonMarkup = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
     const sunMarkup = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>';
@@ -1318,6 +1321,7 @@
       themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
       themeIcon.innerHTML = isDark ? sunMarkup : moonMarkup;
       if (themeColorMeta) themeColorMeta.content = isDark ? '#161716' : '#FAFAF7';
+      if (colorSchemeMeta) colorSchemeMeta.content = isDark ? 'dark' : 'only light';
     }
 
     const THEME_KEY = 'dieticia-theme-v2';
