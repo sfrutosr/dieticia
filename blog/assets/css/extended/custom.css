@@ -12,6 +12,7 @@
   --code-bg: #F3F2EE;
   --border: #E5E3DC;
   --radius: 20px;
+  --footer-height: 108px;
 
   --dieticia-accent: #2C302E;
   --dieticia-accent-hover: #3A403D;
@@ -514,14 +515,109 @@ button#theme-toggle.theme-toggle:hover {
   border-color: var(--dieticia-green);
 }
 
-/* Pie de página */
-.footer {
+/* Pie de página coherente con la portada de dieticia.com */
+.footer.dieticia-footer {
+  max-width: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 26px var(--gap) 32px;
   border-top: 1px solid var(--border);
+  background: var(--theme);
+  color: var(--secondary);
+  text-align: left;
+  line-height: 1.5;
+}
+
+.footer.dieticia-footer span {
+  margin: 0;
+}
+
+.dieticia-footer-inner {
+  max-width: var(--nav-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 24px;
+  flex-wrap: wrap;
+}
+
+.dieticia-footer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dieticia-footer-brand {
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.dieticia-footer-sub {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  font-size: 0.86rem;
   color: var(--secondary);
 }
 
-.footer a:hover {
+.footer.dieticia-footer a.dieticia-footer-home {
+  color: var(--primary);
+  font-weight: 600;
+  border-bottom: none;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer.dieticia-footer a.dieticia-footer-home:hover {
   color: var(--dieticia-green-ink);
+  border-bottom: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.dieticia-copy-url-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--entry);
+  color: var(--secondary);
+  font-family: var(--font-sans);
+  font-size: 0.87rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.dieticia-copy-url-btn:hover {
+  background: var(--dieticia-subtle);
+  border-color: var(--dieticia-border-hover);
+  color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.dieticia-copy-url-btn.is-copied {
+  border-color: var(--dieticia-green);
+  color: var(--dieticia-green-ink);
+  background: var(--entry);
+}
+
+.dieticia-copy-url-btn svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+  pointer-events: none;
 }
 
 @media (max-width: 640px) {
@@ -536,5 +632,16 @@ button#theme-toggle.theme-toggle:hover {
   }
   .comments-x {
     padding: 22px 20px;
+  }
+  .dieticia-footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .dieticia-footer-meta {
+    align-items: center;
+  }
+  .dieticia-footer-sub {
+    justify-content: center;
   }
 }
