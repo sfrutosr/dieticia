@@ -8,8 +8,8 @@
   <title>Leticia Medialdea · Dieticia — Nutrición online cercana y real</title>
   <meta name="description" content="Leticia Medialdea, dietista-nutricionista (UB) con Postgrado en Patologías Alimentarias (UCA). Asesoramiento nutricional 100 % online especializado en bienestar, menopausia, perimenopausia y nutrición deportiva.">
   <link rel="canonical" href="https://dieticia.com/">
-  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
 
   <!-- Open Graph / LinkedIn / WhatsApp -->
   <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
   <meta property="og:url" content="https://dieticia.com/">
   <meta property="og:title" content="Leticia Medialdea · Dieticia — Nutrición online cercana y real">
   <meta property="og:description" content="Te ayudo a mejorar tu bienestar y disfrutar de una alimentación equilibrada con un plan realista, sostenible y adaptado a tu vida.">
-  <meta property="og:image" content="https://dieticia.com/logo.png">
+  <meta property="og:image" content="https://dieticia.com/logo.jpg">
 
   <!-- X (Twitter) -->
   <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +26,7 @@
   <meta name="twitter:creator" content="@dieticiaonline">
   <meta name="twitter:title" content="Leticia Medialdea · Dieticia — Nutrición online cercana y real">
   <meta name="twitter:description" content="Te ayudo a mejorar tu bienestar y disfrutar de una alimentación equilibrada con un plan realista, sostenible y adaptado a tu vida.">
-  <meta name="twitter:image" content="https://dieticia.com/logo.png">
+  <meta name="twitter:image" content="https://dieticia.com/logo.jpg">
 
   <!-- Google Fonts: Fraunces (títulos cálidos) + Plus Jakarta Sans (cuerpo limpio) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,15 +130,24 @@
     }
 
     .brand-logo-img {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      object-fit: cover;
+      height: 46px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .brand-fallback {
+      display: none;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand.is-fallback .brand-logo-img {
       display: none;
     }
 
-    .brand.has-logo .brand-logo-img {
-      display: block;
+    .brand.is-fallback .brand-fallback {
+      display: inline-flex;
     }
 
     .brand-leaf {
@@ -151,10 +160,6 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-    }
-
-    .brand.has-logo .brand-leaf {
-      display: none;
     }
 
     .brand-leaf svg {
@@ -390,6 +395,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 22%;
       opacity: 0;
       transition: opacity 0.25s ease;
     }
@@ -880,14 +886,16 @@
   <header class="site-header">
     <div class="wrap nav-inner">
       <a class="brand" id="navBrand" href="./" aria-label="Dieticia, inicio">
-        <img class="brand-logo-img" id="navLogoImg" src="logo.png" alt="Logo Dieticia" width="34" height="34" decoding="async">
-        <span class="brand-leaf" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
-            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/>
-            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
-          </svg>
+        <img class="brand-logo-img" id="navLogoImg" src="logo.png" alt="Dieticia" width="70" height="46" decoding="async" fetchpriority="high">
+        <span class="brand-fallback" aria-hidden="true">
+          <span class="brand-leaf">
+            <svg viewBox="0 0 24 24">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Dieticia</span>
         </span>
-        <span class="brand-wordmark">Dieticia</span>
       </a>
 
       <nav class="site-nav" aria-label="Navegación principal">
@@ -926,7 +934,7 @@
                 <span class="portrait-initials">LM</span>
                 <span class="portrait-caption">Dieticia · Nutrición</span>
               </div>
-              <img class="portrait-img" id="portraitImg" src="logo.png" alt="Leticia Medialdea · Dieticia" width="360" height="374" decoding="async" fetchpriority="high">
+              <img class="portrait-img" id="portraitImg" src="leticia.jpg" alt="Leticia Medialdea, dietista-nutricionista" width="840" height="886" decoding="async" fetchpriority="high">
             </div>
           </div>
         </div>
@@ -1145,35 +1153,33 @@
   </footer>
 
   <script>
-    // Gestión limpia de fallback para logo.png (cabecera y retrato del hero)
-    function bindImageFallback(img, container, loadedClass) {
-      if (!img || !container) return;
-      const show = () => {
-        if (img.naturalWidth > 0) container.classList.add(loadedClass);
+    // Gestión limpia de fallback para la foto de Leticia y el logotipo
+    const portraitImg = document.getElementById('portraitImg');
+    const portraitFrame = document.getElementById('portraitFrame');
+    if (portraitImg && portraitFrame) {
+      const showPortrait = () => {
+        if (portraitImg.naturalWidth > 0) portraitFrame.classList.add('has-image');
       };
-      const hide = () => {
-        container.classList.remove(loadedClass);
-        img.hidden = true;
+      const hidePortrait = () => {
+        portraitFrame.classList.remove('has-image');
+        portraitImg.hidden = true;
       };
-      if (img.complete) {
-        if (img.naturalWidth > 0) show();
-        else hide();
+      if (portraitImg.complete) {
+        if (portraitImg.naturalWidth > 0) showPortrait();
+        else hidePortrait();
       } else {
-        img.addEventListener('load', show, { once: true });
-        img.addEventListener('error', hide, { once: true });
+        portraitImg.addEventListener('load', showPortrait, { once: true });
+        portraitImg.addEventListener('error', hidePortrait, { once: true });
       }
     }
 
-    bindImageFallback(
-      document.getElementById('portraitImg'),
-      document.getElementById('portraitFrame'),
-      'has-image'
-    );
-    bindImageFallback(
-      document.getElementById('navLogoImg'),
-      document.getElementById('navBrand'),
-      'has-logo'
-    );
+    const navLogoImg = document.getElementById('navLogoImg');
+    const navBrand = document.getElementById('navBrand');
+    if (navLogoImg && navBrand) {
+      const fallbackLogo = () => navBrand.classList.add('is-fallback');
+      if (navLogoImg.complete && navLogoImg.naturalWidth === 0) fallbackLogo();
+      else navLogoImg.addEventListener('error', fallbackLogo, { once: true });
+    }
   </script>
 </body>
 </html>
