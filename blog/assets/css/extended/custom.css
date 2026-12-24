@@ -219,6 +219,40 @@ button#theme-toggle.theme-toggle:hover {
   border-color: var(--dieticia-border-hover);
 }
 
+/* Iluminación direccional sutil en tarjetas de artículos (solo en modo oscuro) */
+@media (hover: hover) {
+  .post-entry {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .post-entry::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(320px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(110, 148, 64, 0.14), transparent 55%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+    z-index: 0;
+  }
+
+  [data-theme="dark"] .post-entry:hover::before,
+  .dark .post-entry:hover::before {
+    opacity: 1;
+  }
+
+  .post-entry > *:not(.entry-link) {
+    position: relative;
+    z-index: 1;
+  }
+
+  .post-entry > .entry-link {
+    z-index: 2;
+  }
+}
+
 .entry-cover {
   margin-bottom: 18px;
   border-radius: 16px;

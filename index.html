@@ -972,6 +972,43 @@
       pointer-events: none;
     }
 
+    /* Iluminación direccional sutil en tarjetas (solo en modo oscuro) */
+    @media (hover: hover) {
+      .blog-banner,
+      .define-card,
+      .quality-card {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .blog-banner::before,
+      .define-card::before,
+      .quality-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: radial-gradient(320px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(110, 148, 64, 0.14), transparent 55%);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease;
+        z-index: 0;
+      }
+
+      body.dark-theme .blog-banner:hover::before,
+      body.dark-theme .define-card:hover::before,
+      body.dark-theme .quality-card:hover::before {
+        opacity: 1;
+      }
+
+      .blog-banner > *,
+      .define-card > *,
+      .quality-card > * {
+        position: relative;
+        z-index: 1;
+      }
+    }
+
     /* Responsive */
     @media (max-width: 920px) {
       .hero-grid {
@@ -1513,6 +1550,17 @@
             if (copyUrlIcon) copyUrlIcon.innerHTML = copyIconMarkup;
           }, 2000);
         }
+      });
+    }
+
+    // Efecto spotlight sutil que sigue al cursor en tarjetas (visible solo en modo oscuro)
+    if (window.matchMedia('(hover: hover)').matches) {
+      document.querySelectorAll('.blog-banner, .define-card, .quality-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        });
       });
     }
   </script>
