@@ -78,9 +78,11 @@ body,
   line-height: 1.2;
 }
 
-.logo a img.dieticia-header-logo {
+.header .logo a img.dieticia-header-logo {
   height: 28px;
+  max-height: 28px;
   width: auto;
+  max-width: none;
   object-fit: contain;
   vertical-align: middle;
   border-radius: 0;
@@ -160,14 +162,17 @@ body,
   flex-shrink: 0;
 }
 
-img.dieticia-pill-logo {
+.header #menu a.dieticia-home-pill img.dieticia-pill-logo {
   height: 17px;
+  max-height: 17px;
   width: auto;
+  max-width: none;
   object-fit: contain;
   vertical-align: middle;
   border-radius: 0;
   flex-shrink: 0;
   pointer-events: none;
+  margin: 0;
 }
 
 .logo {
@@ -849,16 +854,18 @@ button#theme-toggle.theme-toggle:hover {
     font-size: 1.15rem;
     gap: 8px;
   }
-  .logo a img.dieticia-header-logo {
+  .header .logo a img.dieticia-header-logo {
     height: 24px;
+    max-height: 24px;
   }
   #menu li:first-child a,
   #menu a.dieticia-home-pill {
     padding: 5px 12px;
     font-size: 0.84rem;
   }
-  img.dieticia-pill-logo {
+  .header #menu a.dieticia-home-pill img.dieticia-pill-logo {
     height: 16px;
+    max-height: 16px;
   }
   .home-info {
     padding: 24px 22px;
