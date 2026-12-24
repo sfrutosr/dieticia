@@ -58,9 +58,9 @@
       applyBlogTheme(readSavedTheme());
     });
 
-    // Efecto spotlight sutil en tarjetas de artículos (visible solo en modo oscuro)
+    // Efecto spotlight sutil en tarjetas de artículos y categorías (visible solo en modo oscuro)
     if (window.matchMedia("(hover: hover)").matches) {
-      document.querySelectorAll(".post-entry").forEach(function (card) {
+      document.querySelectorAll(".post-entry, .terms-tags a.term-card").forEach(function (card) {
         card.addEventListener("mousemove", function (e) {
           var rect = card.getBoundingClientRect();
           card.style.setProperty("--mouse-x", (e.clientX - rect.left) + "px");

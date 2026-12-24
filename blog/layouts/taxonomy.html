@@ -1,0 +1,32 @@
+{{- define "main" }}
+
+{{- $heading := .Title -}}
+{{- if eq .Type "categories" }}{{- $heading = "Categorías" -}}{{- else if eq .Type "tags" }}{{- $heading = "Etiquetas" -}}{{- end -}}
+{{- if $heading }}
+<header class="page-header">
+  <h1>{{ $heading }}</h1>
+  {{- if .Description }}
+  <div class="post-description">
+    {{ .Description }}
+  </div>
+  {{- end }}
+</header>
+{{- end }}
+
+<ul class="terms-tags">
+  {{- $type := .Type }}
+  {{- range .Data.Terms.ByCount }}
+    {{- $name := .Name }}
+    {{- $count := .Count }}
+    {{- with site.GetPage (printf "/%s/%s" $type $name) }}
+    <li>
+      <a class="term-card" href="{{ .Permalink }}">
+        <span class="term-name">{{ .LinkTitle }}</span>
+        <span class="term-count" aria-label="{{ $count }} artículos">{{ $count }}</span>
+      </a>
+    </li>
+    {{- end }}
+  {{- end }}
+</ul>
+
+{{- end }}

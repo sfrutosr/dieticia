@@ -55,12 +55,17 @@ copyright = "© 2026 dieticia.com · Leticia Medialdea"
     apple_touch_icon = "favicon.png"
     theme_color = "#FAFAF7"
 
+  [params.search]
+    fields = ["title", "tags", "categories", "summary"]
+    fuzzy = true
+    limit = 20
+
   [params.fuseOpts]
     isCaseSensitive = false
     shouldSort = true
     location = 0
-    distance = 1000
-    threshold = 0.4
+    distance = 100
+    threshold = 0.2
     minMatchCharLength = 2
     keys = ["title", "permalink", "summary", "content"]
 
