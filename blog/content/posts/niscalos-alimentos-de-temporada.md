@@ -3,6 +3,8 @@ title: "Níscalos. Alimentos de temporada"
 date: 2020-11-18T10:00:00+01:00
 slug: "niscalos-alimentos-de-temporada"
 url: "/niscalos-alimentos-de-temporada/"
+aliases:
+  - "/posts/niscalos-alimentos-de-temporada/"
 description: "Existen muchos tipos de setas comestibles, pero hoy hablaremos de los níscalos o Lactarius deliciosus, una de las variedades más consumidas en nuestro país…"
 categories:
   - "Alimentación sostenible"

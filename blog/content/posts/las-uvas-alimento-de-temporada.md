@@ -3,6 +3,8 @@ title: "Las uvas. Alimento de temporada."
 date: 2021-09-15T16:11:26+01:00
 slug: "las-uvas-alimento-de-temporada"
 url: "/las-uvas-alimento-de-temporada/"
+aliases:
+  - "/posts/las-uvas-alimento-de-temporada/"
 description: "La uva es el fruto que crece en los racimos de la vid común o vid europea. Pertenece al género Vitis, de la familia de las Vitáceas, que incluye más de 600…"
 categories:
   - "Fruta"

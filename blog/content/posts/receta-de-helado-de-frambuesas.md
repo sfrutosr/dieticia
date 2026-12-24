@@ -3,6 +3,8 @@ title: "Receta de helado de frambuesas"
 date: 2020-09-02T17:03:59+01:00
 slug: "receta-de-helado-de-frambuesas"
 url: "/receta-de-helado-de-frambuesas/"
+aliases:
+  - "/posts/receta-de-helado-de-frambuesas/"
 description: "Todavía nos quedan algunos días de calor y seguimos buscando opciones de meriendas o entrehoras saludables, frescas y diferentes."
 categories:
   - "Recetas"

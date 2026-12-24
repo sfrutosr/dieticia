@@ -3,6 +3,8 @@ title: "Edulcorantes acalóricos"
 date: 2021-06-09T10:00:00+01:00
 slug: "edulcorantes-acaloricos"
 url: "/edulcorantes-acaloricos/"
+aliases:
+  - "/posts/edulcorantes-acaloricos/"
 description: "Llamamos edulcorante cualquier sustancia que aporte un sabor dulce, similar al del azúcar, a un alimento o producto. Este edulcorante puede ser artificial o…"
 categories:
   - "Edulcorantes acalóricos"

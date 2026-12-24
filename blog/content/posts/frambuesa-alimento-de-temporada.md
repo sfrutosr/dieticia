@@ -3,6 +3,8 @@ title: "Frambuesa. Alimento de temporada."
 date: 2021-07-07T10:00:00+01:00
 slug: "frambuesa-alimento-de-temporada"
 url: "/frambuesa-alimento-de-temporada/"
+aliases:
+  - "/posts/frambuesa-alimento-de-temporada/"
 description: "La frambuesa es el fruto del frambueso o sangüeso. Es una planta procedente de Europa y se cree que su origen procede del monte Ida, en Grecia."
 categories:
   - "Alimentos"

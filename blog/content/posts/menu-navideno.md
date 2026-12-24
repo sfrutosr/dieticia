@@ -3,6 +3,8 @@ title: "Menú navideño"
 date: 2021-12-14T18:19:47+01:00
 slug: "menu-navideno"
 url: "/menu-navideno/"
+aliases:
+  - "/posts/menu-navideno/"
 description: "legados a este punto del mes de diciembre las comidas y cenas festivas van quedando organizadas. Preparar el menú puede llegar a ser todo un reto, por lo…"
 categories:
   - "Menú"

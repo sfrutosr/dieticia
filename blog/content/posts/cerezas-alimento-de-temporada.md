@@ -3,6 +3,8 @@ title: "Cerezas. Alimento de temporada."
 date: 2021-06-02T10:00:00+01:00
 slug: "cerezas-alimento-de-temporada"
 url: "/cerezas-alimento-de-temporada/"
+aliases:
+  - "/posts/cerezas-alimento-de-temporada/"
 description: "En esta época del año empiezan a aparecer las cerezas en nuestros mercados. Fruta que suele llamar mucho la atención de los niños y de los mayores."
 categories:
   - "Alimentos"

@@ -3,6 +3,8 @@ title: "Ayuno intermitente: una herramienta, no una obligación"
 date: 2026-08-25T19:06:03+01:00
 slug: "ayuno-intermitente-una-herramienta-no-una-obligacion"
 url: "/ayuno-intermitente-una-herramienta-no-una-obligacion/"
+aliases:
+  - "/posts/ayuno-intermitente-una-herramienta-no-una-obligacion/"
 description: "El ayuno intermitente es uno de los temas más hablados sobre nutrición en los últimos años: ¿Se debe ayunar 12, 14 o 16 horas? ¿Se debe suprimir la cena o…"
 categories:
   - "Alimentación"

@@ -3,6 +3,8 @@ title: "He comprado huevos y ahora ¿Qué hago?"
 date: 2021-06-30T10:00:00+01:00
 slug: "he-comprado-huevos-y-ahora-que-hago"
 url: "/he-comprado-huevos-y-ahora-que-hago/"
+aliases:
+  - "/posts/he-comprado-huevos-y-ahora-que-hago/"
 description: "Los huevos y sus derivados son alimentos que suelen estar contaminados por salmonela, por lo que su manipulación será sumamente importante, teniendo en…"
 categories:
   - "Seguridad alimentaria"

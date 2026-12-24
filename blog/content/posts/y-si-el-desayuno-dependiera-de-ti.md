@@ -3,6 +3,8 @@ title: "¿Y si el desayuno dependiera de ti?"
 date: 2026-07-29T18:20:02+01:00
 slug: "y-si-el-desayuno-dependiera-de-ti"
 url: "/y-si-el-desayuno-dependiera-de-ti/"
+aliases:
+  - "/posts/y-si-el-desayuno-dependiera-de-ti/"
 description: "Hemos pasado de predicar que el desayuno es la comida más importante del día a darle vueltas al ayuno intermitente. Entonces… ¿desayuno sí o desayuno no?…"
 categories:
   - "Alimentación"

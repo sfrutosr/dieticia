@@ -3,6 +3,8 @@ title: "Té Kombucha. Mentiras y verdades."
 date: 2021-08-25T10:00:00+01:00
 slug: "te-kombucha-mentiras-y-verdades"
 url: "/te-kombucha-mentiras-y-verdades/"
+aliases:
+  - "/posts/te-kombucha-mentiras-y-verdades/"
 description: "La Kombucha o té kombucha, conocido también como hongo machuriano, hongo del té u hongo chin, es una bebida milenaria. Se cree que puede ser procedente de…"
 categories:
   - "Bebidas"

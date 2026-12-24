@@ -3,6 +3,8 @@ title: "¿El menú navideño te quita el sueño?"
 date: 2021-12-08T15:17:00+01:00
 slug: "el-menu-navideno-te-quita-el-sueno"
 url: "/el-menu-navideno-te-quita-el-sueno/"
+aliases:
+  - "/posts/el-menu-navideno-te-quita-el-sueno/"
 description: "Llegado el mes de diciembre, quien más y quien menos, tiene organizadas las fechas más señaladas de este mes. Si tienes invitados en casa y quieres tener…"
 categories:
   - "Navidad"

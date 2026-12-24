@@ -3,6 +3,8 @@ title: "Menú y consejos navideños"
 date: 2020-12-16T10:00:00+01:00
 slug: "menu-y-consejos-navidenos"
 url: "/menu-y-consejos-navidenos/"
+aliases:
+  - "/posts/menu-y-consejos-navidenos/"
 description: "En poco más de una semana nos veremos sumergidos por completo en las fiestas de Navidad, así que te traigo un menú saludable, que puede servirte de…"
 categories:
   - "Menú"

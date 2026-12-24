@@ -3,6 +3,8 @@ title: "¿Es lo mismo fecha de caducidad y consumo preferente?"
 date: 2021-02-10T10:00:00+01:00
 slug: "es-lo-mismo-fecha-de-caducidad-y-consumo-preferente"
 url: "/es-lo-mismo-fecha-de-caducidad-y-consumo-preferente/"
+aliases:
+  - "/posts/es-lo-mismo-fecha-de-caducidad-y-consumo-preferente/"
 description: "No todos los alimentos necesitan el mismo tipo de etiquetado, encontramos los muy perecederos, que deben llevar en su envase indicada claramente la fecha de…"
 categories:
   - "Alimentación"

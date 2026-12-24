@@ -3,6 +3,8 @@ title: "Las nueces. Alimento de temporada"
 date: 2020-10-07T10:00:11+01:00
 slug: "las-nueces-alimento-de-temporada"
 url: "/las-nueces-alimento-de-temporada/"
+aliases:
+  - "/posts/las-nueces-alimento-de-temporada/"
 description: "La nuez es la semilla del árbol del nogal y se considera un fruto seco oleaginoso muy nutritivo."
 categories:
   - "Frutos secos"

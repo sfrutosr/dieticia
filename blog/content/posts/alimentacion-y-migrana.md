@@ -3,6 +3,8 @@ title: "Alimentación y migraña"
 date: 2021-02-24T10:00:00+01:00
 slug: "alimentacion-y-migrana"
 url: "/alimentacion-y-migrana/"
+aliases:
+  - "/posts/alimentacion-y-migrana/"
 description: "La migraña es muy difícil de combatir, incluso con medicación específica para ello, y no tiene cura, pero sí se puede trabajar para evitar que aparezcan…"
 categories:
   - "Migraña"

@@ -3,6 +3,8 @@ title: "Mandarina. Alimento de temporada"
 date: 2021-10-28T17:08:10+01:00
 slug: "mandarina-alimento-de-temporada"
 url: "/mandarina-alimento-de-temporada/"
+aliases:
+  - "/posts/mandarina-alimento-de-temporada/"
 description: "van dando paso a las que consumimos durante el otoño y el invierno. Una de las frutas por excelencia en esta temporada, son las mandarinas."
 categories:
   - "Fruta"

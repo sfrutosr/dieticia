@@ -3,6 +3,8 @@ title: "Alcachofa. Alimento de temporada"
 date: 2021-05-05T11:24:53+01:00
 slug: "alcachofa-alimento-de-temporada"
 url: "/alcachofa-alimento-de-temporada/"
+aliases:
+  - "/posts/alcachofa-alimento-de-temporada/"
 description: "Pertenece a la familia de las Asteráceas (Compuestas) con más de 20.000 especies, de las que muy pocas se cultivan. Esta familia se caracteriza porque sus…"
 categories:
   - "Verdura"

@@ -3,6 +3,8 @@ title: "Alimentación sin gluten. ¿Es saludable para toda la población?"
 date: 2021-01-27T10:54:43+01:00
 slug: "dieta-sin-gluten-es-saludable-para-toda-la-poblacion"
 url: "/dieta-sin-gluten-es-saludable-para-toda-la-poblacion/"
+aliases:
+  - "/posts/dieta-sin-gluten-es-saludable-para-toda-la-poblacion/"
 description: "En este blog, publiqué hace unas semanas un artículo sobre el consumo de alimentos sin lactosa y sus efectos en personas no intolerantes. Pues bien, el…"
 categories:
   - "Alimentación"

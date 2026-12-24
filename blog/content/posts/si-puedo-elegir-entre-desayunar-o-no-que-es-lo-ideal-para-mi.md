@@ -3,6 +3,8 @@ title: "Si puedo elegir entre desayunar o no, ¿qué es lo ideal para mí?"
 date: 2026-08-05T17:40:42+01:00
 slug: "si-puedo-elegir-entre-desayunar-o-no-que-es-lo-ideal-para-mi"
 url: "/si-puedo-elegir-entre-desayunar-o-no-que-es-lo-ideal-para-mi/"
+aliases:
+  - "/posts/si-puedo-elegir-entre-desayunar-o-no-que-es-lo-ideal-para-mi/"
 description: "En el anterior artículo hablaba sobre los desayunos. Cada persona tiene unos horarios, costumbres, preferencias y necesidades diferentes, por eso tu…"
 categories:
   - "Desayunos"

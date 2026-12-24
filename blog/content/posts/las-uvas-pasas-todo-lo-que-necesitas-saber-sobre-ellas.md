@@ -3,6 +3,8 @@ title: "Las uvas pasas. Todo lo que necesitas saber sobre ellas."
 date: 2021-09-23T17:17:02+01:00
 slug: "las-uvas-pasas-todo-lo-que-necesitas-saber-sobre-ellas"
 url: "/las-uvas-pasas-todo-lo-que-necesitas-saber-sobre-ellas/"
+aliases:
+  - "/posts/las-uvas-pasas-todo-lo-que-necesitas-saber-sobre-ellas/"
 description: "Las uvas pasas se elaboran deshidratándolas al sol o mediante procedimientos industriales, por lo que se convierte una fruta fresca en una fruta…"
 categories:
   - "Fruta"

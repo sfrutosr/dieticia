@@ -3,6 +3,8 @@ title: "Nos vamos de tapeo"
 date: 2021-07-21T12:21:21+01:00
 slug: "nos-vamos-de-tapeo"
 url: "/nos-vamos-de-tapeo/"
+aliases:
+  - "/posts/nos-vamos-de-tapeo/"
 description: "Estamos en pleno verano y entre ola y ola de calor, playita, piscina y paseos al aire libre, quien más quien menos, se sienta en una terracita a tomar algo…"
 categories:
   - "Alimentación"

@@ -3,6 +3,8 @@ title: "Espárragos. Alimentos de temporada."
 date: 2021-04-07T09:46:18+01:00
 slug: "esparragos-alimento-de-temporada"
 url: "/esparragos-alimento-de-temporada/"
+aliases:
+  - "/posts/esparragos-alimento-de-temporada/"
 description: "Los espárragos silvestres son tallos jóvenes y tiernos que proceden de la esparraguera (asparagus acutifolius L.), planta de la familia de las Liliáceas…"
 categories:
   - "Alimentos"

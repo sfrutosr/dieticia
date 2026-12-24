@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dieticia.com/sitemap.xml
+Sitemap: https://dieticia.com/blog/sitemap.xml

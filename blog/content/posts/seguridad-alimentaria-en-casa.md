@@ -3,6 +3,8 @@ title: "Seguridad alimentaria en casa"
 date: 2021-06-23T10:00:00+01:00
 slug: "seguridad-alimentaria-en-casa"
 url: "/seguridad-alimentaria-en-casa/"
+aliases:
+  - "/posts/seguridad-alimentaria-en-casa/"
 description: "En la industria alimentaria se llevan a cabo rigurosos controles para reducir el máximo posible el riesgo de contaminaciones de alimentos, sin embargo, esta…"
 categories:
   - "Seguridad alimentaria"

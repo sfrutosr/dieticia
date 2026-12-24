@@ -3,6 +3,8 @@ title: "Diferencias entre pan tradicional y pan precongelado"
 date: 2021-01-07T10:00:00+01:00
 slug: "diferencias-entre-pan-tradicional-y-pan-precongelado"
 url: "/diferencias-entre-pan-tradicional-y-pan-precongelado/"
+aliases:
+  - "/posts/diferencias-entre-pan-tradicional-y-pan-precongelado/"
 description: "Para aquellas personas que siempre han consumido pan de horno, cada vez les es más difícil encontrarlo. Los antiguos panaderos de toda la vida, que se…"
 categories:
   - "Pan"

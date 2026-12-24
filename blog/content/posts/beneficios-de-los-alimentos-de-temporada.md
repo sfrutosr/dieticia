@@ -3,6 +3,8 @@ title: "Beneficios de los alimentos de temporada"
 date: 2020-08-23T17:48:05+01:00
 slug: "beneficios-de-los-alimentos-de-temporada"
 url: "/beneficios-de-los-alimentos-de-temporada/"
+aliases:
+  - "/posts/beneficios-de-los-alimentos-de-temporada/"
 description: "En la actualidad, estamos tan acostumbrados a disponer de cualquier alimento en cualquier época del año, que, en muchos casos, hemos olvidado cuál es su…"
 categories:
   - "Alimentación"

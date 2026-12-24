@@ -3,6 +3,8 @@ title: "Volver a reconocer lo que comemos"
 date: 2026-05-20T19:08:31+01:00
 slug: "volver-a-reconocer-los-que-comemos"
 url: "/volver-a-reconocer-los-que-comemos/"
+aliases:
+  - "/posts/volver-a-reconocer-los-que-comemos/"
 description: "Comprar ingredientes en lugar de productos, puede ser una de las formas más sencillas de mejorar nuestra alimentación."
 categories:
   - "Alimentación"

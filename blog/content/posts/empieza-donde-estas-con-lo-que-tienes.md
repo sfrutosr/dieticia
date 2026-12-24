@@ -3,6 +3,8 @@ title: "Empieza donde estás, con lo que tienes"
 date: 2026-06-30T19:58:31+01:00
 slug: "empieza-donde-estas-con-lo-que-tienes"
 url: "/empieza-donde-estas-con-lo-que-tienes/"
+aliases:
+  - "/posts/empieza-donde-estas-con-lo-que-tienes/"
 description: "No dejes que la búsqueda de la perfección te impida empezar."
 categories:
   - "Alimentación"

@@ -3,6 +3,8 @@ title: "La cafeína y sus efectos"
 date: 2021-03-17T10:00:00+01:00
 slug: "la-cafeina-y-sus-efectos"
 url: "/la-cafeina-y-sus-efectos/"
+aliases:
+  - "/posts/la-cafeina-y-sus-efectos/"
 description: "Nuestro ritmo de vida y las preferencias alimentarias individuales de cada uno hacen que en nuestro día a día tomemos alimentos ricos en cafeína. Algunas…"
 categories:
   - "Cafeína"

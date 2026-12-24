@@ -3,6 +3,8 @@ title: "Fresas y fresones. Alimentos de temporada."
 date: 2021-03-10T10:55:01+01:00
 slug: "fresas-y-fresones-alimentos-de-temporada"
 url: "/fresas-y-fresones-alimentos-de-temporada/"
+aliases:
+  - "/posts/fresas-y-fresones-alimentos-de-temporada/"
 description: "La llegada de los fresones da comienzo a la primavera, es el punto de inflexión entre las frutas de invierno y las de verano y su llegada siempre es muy…"
 categories:
   - "Alimentos"

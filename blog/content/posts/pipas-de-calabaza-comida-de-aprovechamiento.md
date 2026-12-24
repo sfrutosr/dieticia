@@ -3,6 +3,8 @@ title: "Pipas de calabaza. Comida de aprovechamiento."
 date: 2020-10-14T10:00:00+01:00
 slug: "pipas-de-calabaza-comida-de-aprovechamiento"
 url: "/pipas-de-calabaza-comida-de-aprovechamiento/"
+aliases:
+  - "/posts/pipas-de-calabaza-comida-de-aprovechamiento/"
 description: "Cuando compramos calabaza la pelamos y vaciamos de pipas antes de cocinarla. Lo más habitual es que estos restos acaben en el cubo de la basura. ¿Te has…"
 categories:
   - "Alimentación sostenible"

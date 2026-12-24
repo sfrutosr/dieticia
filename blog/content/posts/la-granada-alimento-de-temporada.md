@@ -3,6 +3,8 @@ title: "La granada. Alimento de temporada"
 date: 2020-12-09T10:00:00+01:00
 slug: "la-granada-alimento-de-temporada"
 url: "/la-granada-alimento-de-temporada/"
+aliases:
+  - "/posts/la-granada-alimento-de-temporada/"
 description: "La granada o “Punica granatum” es una infrutescencia, fruto del árbol llamado granado, de la familia de las Punicáceas, pequeña familia de árboles y…"
 categories:
   - "Fruta"

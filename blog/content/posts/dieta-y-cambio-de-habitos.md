@@ -3,6 +3,8 @@ title: "No necesitas cambiar toda tu alimentación para comer mejor"
 date: 2026-09-28T19:40:00+01:00
 slug: "dieta-y-cambio-de-habitos"
 url: "/dieta-y-cambio-de-habitos/"
+aliases:
+  - "/posts/dieta-y-cambio-de-habitos/"
 description: "¿Cuántas cosas empezamos que no somos capaces de terminar? Esta pregunta resulta muy fácil, pero a la vez, difícil de responder. Nos proponemos cambios en…"
 categories:
   - "Alimentación"

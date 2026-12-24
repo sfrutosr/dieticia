@@ -3,6 +3,8 @@ title: "La enfermedad Celiaca"
 date: 2020-12-02T10:00:00+01:00
 slug: "la-enfermedad-celiaca"
 url: "/la-enfermedad-celiaca/"
+aliases:
+  - "/posts/la-enfermedad-celiaca/"
 description: "La enfermedad celiaca (EC) es una enfermedad sistémica inmunomediada, provocada por el gluten y prolaminas relacionadas, en individuos genéticamente…"
 categories:
   - "Enfermedad alimentaria"

@@ -3,6 +3,8 @@ title: "Acabó la Navidad. ¿Y ahora qué?"
 date: 2021-01-08T11:49:06+01:00
 slug: "acabo-la-navidad-y-ahora-que"
 url: "/acabo-la-navidad-y-ahora-que/"
+aliases:
+  - "/posts/acabo-la-navidad-y-ahora-que/"
 description: "Pasadas las Navidades, volvemos a la rutina de nuestro día a día. Nos subimos a la báscula y podemos encontrar 2 situaciones: quien más o menos ha mantenido…"
 categories:
   - "Alimentación"

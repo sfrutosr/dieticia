@@ -3,6 +3,8 @@ title: "El melón. Alimento de temporada"
 date: 2021-08-11T10:00:00+01:00
 slug: "el-melon-alimento-de-temporada"
 url: "/el-melon-alimento-de-temporada/"
+aliases:
+  - "/posts/el-melon-alimento-de-temporada/"
 description: "El melón es el fruto de la melonera, planta de tallo rastrero, procedente de la familia de las Cucurbitáceas. Generalmente producen frutos de gran tamaño y…"
 categories:
   - "Alimentos"

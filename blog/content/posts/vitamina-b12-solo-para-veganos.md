@@ -3,6 +3,8 @@ title: "Vitamina B12 ¿sólo para veganos?"
 date: 2021-03-24T11:20:57+01:00
 slug: "vitamina-b12-solo-para-veganos"
 url: "/vitamina-b12-solo-para-veganos/"
+aliases:
+  - "/posts/vitamina-b12-solo-para-veganos/"
 description: "La vitamina B12 es conocida, sobre todo en la población que sigue una alimentación vegana, debido a que únicamente se encuentra en alimentos de origen…"
 categories:
   - "Vitaminas"

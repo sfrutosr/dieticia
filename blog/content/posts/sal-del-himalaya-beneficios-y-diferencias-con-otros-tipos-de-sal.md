@@ -3,6 +3,8 @@ title: "Sal del Himalaya. Beneficios y diferencias con otros tipos de sal"
 date: 2020-11-11T10:51:01+01:00
 slug: "sal-del-himalaya-beneficios-y-diferencias-con-otros-tipos-de-sal"
 url: "/sal-del-himalaya-beneficios-y-diferencias-con-otros-tipos-de-sal/"
+aliases:
+  - "/posts/sal-del-himalaya-beneficios-y-diferencias-con-otros-tipos-de-sal/"
 description: "En los últimos años se ha puesto de moda utilizar sal del Himalaya para cocinar por tener, según dicen, propiedades beneficiosas para el organismo. Además…"
 categories:
   - "Alimentación"

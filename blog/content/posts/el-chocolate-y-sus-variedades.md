@@ -3,6 +3,8 @@ title: "El chocolate y sus variedades"
 date: 2021-03-03T11:03:00+01:00
 slug: "el-chocolate-y-sus-variedades"
 url: "/el-chocolate-y-sus-variedades/"
+aliases:
+  - "/posts/el-chocolate-y-sus-variedades/"
 description: "¿Te gusta el chocolate? Podemos enloquecer observando, en las estanterías del supermercado, la cantidad de productos que hay elaborados con este ingrediente…"
 categories:
   - "Alimentos"

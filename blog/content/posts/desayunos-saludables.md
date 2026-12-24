@@ -3,6 +3,8 @@ title: "Desayunos saludables"
 date: 2021-05-19T10:00:00+01:00
 slug: "desayunos-saludables"
 url: "/desayunos-saludables/"
+aliases:
+  - "/posts/desayunos-saludables/"
 description: "Te propongo 3 opciones de desayuno que te ayudarán a salir de la rutina. Algunos se preparan rápidamente o se pueden dejar medio preparados la noche…"
 categories:
   - "Menú"

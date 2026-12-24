@@ -3,6 +3,8 @@ title: "Cómo organizar un picnic"
 date: 2021-05-26T10:00:00+01:00
 slug: "como-organizar-un-picnic"
 url: "/como-organizar-un-picnic/"
+aliases:
+  - "/posts/como-organizar-un-picnic/"
 description: "Con la llegada del calor cada vez nos apetece más salir a la calle y se inaugura oficialmente la temporada de comidas en el campo, en la montaña, en la…"
 categories:
   - "Conservación de alimentos"

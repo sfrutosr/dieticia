@@ -3,6 +3,8 @@ title: "¿Cava o Champán?"
 date: 2020-12-30T10:00:00+01:00
 slug: "cava-o-champan"
 url: "/cava-o-champan/"
+aliases:
+  - "/posts/cava-o-champan/"
 description: "El brindis es un gesto muy común de las fechas en las que nos encontramos. Brindamos por las fiestas, por nuestra familia, por el año nuevo y por un largo…"
 categories:
   - "Bebidas"

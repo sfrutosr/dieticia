@@ -3,6 +3,8 @@ title: "¿La espirulina sirve para adelgazar?"
 date: 2023-01-15T18:34:09+01:00
 slug: "la-espirulina-sirve-para-adelgazar"
 url: "/la-espirulina-sirve-para-adelgazar/"
+aliases:
+  - "/posts/la-espirulina-sirve-para-adelgazar/"
 description: "Al abrir el navegador y buscar espirulina aparece la palabra “alga” por todas partes, sin embargo, se trata de una cianobacteria, es decir, una bacteria…"
 categories:
   - "Alimentación"

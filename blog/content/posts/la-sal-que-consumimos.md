@@ -3,6 +3,8 @@ title: "La sal que consumimos"
 date: 2021-04-14T10:00:00+01:00
 slug: "la-sal-que-consumimos"
 url: "/la-sal-que-consumimos/"
+aliases:
+  - "/posts/la-sal-que-consumimos/"
 description: "Nuestro organismo necesita sodio para realizar sus funciones vitales correctamente. El sodio se encuentra en la sal de mesa y también de forma natural en…"
 categories:
   - "Condimentos"

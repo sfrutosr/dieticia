@@ -3,6 +3,8 @@ title: "Planning de menú semanal"
 date: 2023-09-26T16:00:00+01:00
 slug: "planning-de-menu-semanal"
 url: "/planning-de-menu-semanal/"
+aliases:
+  - "/posts/planning-de-menu-semanal/"
 description: "Una alimentación saludable para por una buena planificación. Como ya habrás podido comprobar, si en tu despensa no tienes los productos adecuados, por más…"
 categories:
   - "Alimentación"

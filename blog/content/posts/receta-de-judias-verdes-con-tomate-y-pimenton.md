@@ -3,6 +3,8 @@ title: "Receta de judías verdes con tomate y pimentón"
 date: 2020-11-25T10:00:03+01:00
 slug: "receta-de-judias-verdes-con-tomate-y-pimenton"
 url: "/receta-de-judias-verdes-con-tomate-y-pimenton/"
+aliases:
+  - "/posts/receta-de-judias-verdes-con-tomate-y-pimenton/"
 description: "Comer verdura puede ser relativamente aburrido si siempre optamos por cocinarlas hervidas y con aceite. Con algunos cambios sencillos podemos obtener…"
 categories:
   - "Recetas"

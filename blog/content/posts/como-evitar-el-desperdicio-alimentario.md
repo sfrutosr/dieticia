@@ -3,6 +3,8 @@ title: "Cómo evitar el desperdicio alimentario"
 date: 2020-12-23T10:00:00+01:00
 slug: "como-evitar-el-desperdicio-alimentario"
 url: "/como-evitar-el-desperdicio-alimentario/"
+aliases:
+  - "/posts/como-evitar-el-desperdicio-alimentario/"
 description: "El desperdicio alimentario es una cuestión pendiente de mejorar y que nos persigue en nuestro día a día. Con el fin de mejorar estas cifras, individualmente…"
 categories:
   - "Alimentación sostenible"

@@ -3,6 +3,8 @@ title: "La Congelación de los Alimentos (Parte I)"
 date: 2021-04-21T10:00:00+01:00
 slug: "la-congelacion-de-los-alimentos"
 url: "/la-congelacion-de-los-alimentos/"
+aliases:
+  - "/posts/la-congelacion-de-los-alimentos/"
 description: "La congelación es un método de conservación de alimentos muy eficaz, que nos permite almacenar alimentos durante un periodo de tiempo, más o menos largo…"
 categories:
   - "Conservación de alimentos"

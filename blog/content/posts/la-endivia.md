@@ -3,6 +3,8 @@ title: "La endivia"
 date: 2021-02-17T11:11:30+01:00
 slug: "la-endivia"
 url: "/la-endivia/"
+aliases:
+  - "/posts/la-endivia/"
 description: "La endivia o endibia (ambas están permitidas) es una hortaliza que pertenece a la familia de las Asteráceas (Compuestas) cuyo nombre actual deriva del…"
 categories:
   - "Alimentos"

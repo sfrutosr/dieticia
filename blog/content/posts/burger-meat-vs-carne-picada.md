@@ -3,6 +3,8 @@ title: "Burger meat vs carne picada"
 date: 2020-10-21T10:00:00+01:00
 slug: "burger-meat-vs-carne-picada"
 url: "/burger-meat-vs-carne-picada/"
+aliases:
+  - "/posts/burger-meat-vs-carne-picada/"
 description: "Algunos alimentos que se han sometido a una elaboración previa pueden confundirse con otros que apenas han sido manipulados. Para ponernos en situación, es…"
 categories:
   - "Alimentación"

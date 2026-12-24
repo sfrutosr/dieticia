@@ -3,6 +3,8 @@ title: "La congelación de los alimentos (Parte II)"
 date: 2021-04-28T10:00:00+01:00
 slug: "la-congelacion-de-los-alimentos-parte-ii"
 url: "/la-congelacion-de-los-alimentos-parte-ii/"
+aliases:
+  - "/posts/la-congelacion-de-los-alimentos-parte-ii/"
 description: "La semana pasada también hablé en este blog sobre la congelación de los alimentos. Sin embargo, pese a que la congelación es algo que hacemos en nuestras…"
 categories:
   - "Conservación de alimentos"

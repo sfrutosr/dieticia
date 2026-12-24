@@ -3,6 +3,8 @@ title: "Los efectos de los refrescos en nuestro cuerpo"
 date: 2020-09-16T10:51:29+01:00
 slug: "los-efectos-de-los-refrescos-en-nuestro-cuerpo"
 url: "/los-efectos-de-los-refrescos-en-nuestro-cuerpo/"
+aliases:
+  - "/posts/los-efectos-de-los-refrescos-en-nuestro-cuerpo/"
 description: "Pese a que la recomendación es tomar agua como bebida principal, seguimos encontrando una parte de la población que preferentemente toma refrescos. ¿Sabemos…"
 categories:
   - "Refrescos"

@@ -3,6 +3,8 @@ title: "El cacao"
 date: 2021-02-03T11:36:47+01:00
 slug: "el-cacao"
 url: "/el-cacao/"
+aliases:
+  - "/posts/el-cacao/"
 description: "El cacao es el fruto del árbol cacaotero o Theobroma cacao, que se cultiva en zonas cálidas y húmedas del planeta. Las semillas de este fruto se utilizan…"
 categories:
   - "Alimentos"

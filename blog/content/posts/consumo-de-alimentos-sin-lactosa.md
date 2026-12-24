@@ -3,6 +3,8 @@ title: "Consumo de alimentos sin lactosa"
 date: 2020-10-28T10:00:00+01:00
 slug: "consumo-de-alimentos-sin-lactosa"
 url: "/consumo-de-alimentos-sin-lactosa/"
+aliases:
+  - "/posts/consumo-de-alimentos-sin-lactosa/"
 description: "En la actualidad, la industria alimentaria nos ofrece una gran selección de productos que pueden ayudarnos a encontrarnos mejor o mejorar nuestra calidad de…"
 categories:
   - "Intolerancias"

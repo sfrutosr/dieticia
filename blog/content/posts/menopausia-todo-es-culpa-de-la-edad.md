@@ -3,6 +3,8 @@ title: "Menopausia ¿todo es culpa de la edad?"
 date: 2025-05-07T14:07:02+01:00
 slug: "menopausia-todo-es-culpa-de-la-edad"
 url: "/menopausia-todo-es-culpa-de-la-edad/"
+aliases:
+  - "/posts/menopausia-todo-es-culpa-de-la-edad/"
 description: "Resulta muy frustrante empezar a experimentar diversos síntomas, que pueden ser más o menos molestos y cuando le consultas a tu médico, te mire con una…"
 categories:
   - "Menopausia"

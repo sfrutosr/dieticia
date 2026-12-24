@@ -3,6 +3,8 @@ title: "Consumo de pescado de temporada"
 date: 2020-09-09T09:26:39+01:00
 slug: "consumo-de-pescado-de-temporada"
 url: "/consumo-de-pescado-de-temporada/"
+aliases:
+  - "/posts/consumo-de-pescado-de-temporada/"
 description: "En el momento de comprar pescado, solemos guiarnos exclusivamente por nuestras preferencias personales y no según la mejor temporada de consumo, teniendo en…"
 categories:
   - "Alimentación"

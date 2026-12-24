@@ -3,6 +3,8 @@ title: "Champiñones y agaritina"
 date: 2021-01-20T10:00:00+01:00
 slug: "champinones-y-agaritina"
 url: "/champinones-y-agaritina/"
+aliases:
+  - "/posts/champinones-y-agaritina/"
 description: "Hace unos días publiqué una receta de carpaccio de champiñones en mis redes sociales y apareció, como una sombra oscura, la agaritina que contienen junto…"
 categories:
   - "Alimentación"

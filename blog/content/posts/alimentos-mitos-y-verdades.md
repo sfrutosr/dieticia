@@ -3,6 +3,8 @@ title: "Alimentos, mitos y verdades (I)"
 date: 2020-08-27T16:47:08+01:00
 slug: "alimentos-mitos-y-verdades"
 url: "/alimentos-mitos-y-verdades/"
+aliases:
+  - "/posts/alimentos-mitos-y-verdades/"
 description: "“¡Tómate rápido el zumo que se le van las vitaminas!” Hemos oído esta frase en infinidad de ocasiones, pero ¿es cierta? La respuesta es no. Aunque es cierto…"
 categories:
   - "Alimentación"

@@ -3,6 +3,8 @@ title: "Col lombarda, la verdura navideña que nos acompaña todo el año."
 date: 2021-01-13T10:00:00+01:00
 slug: "col-lombarda-la-verdura-navidena-que-nos-acompana-todo-el-ano"
 url: "/col-lombarda-la-verdura-navidena-que-nos-acompana-todo-el-ano/"
+aliases:
+  - "/posts/col-lombarda-la-verdura-navidena-que-nos-acompana-todo-el-ano/"
 description: "La col lombarda, también llamada col morada o roja, está presente en nuestros mercados durante todo el año, pero en España es más habitual consumirla en…"
 categories:
   - "Verdura"

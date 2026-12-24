@@ -3,6 +3,8 @@ title: "Menú de carpaccio de calabacín y pollo crujiente al horno"
 date: 2020-09-23T09:10:12+01:00
 slug: "menu-de-carpaccio-de-calabacin-y-pollo-crujiente-al-horno"
 url: "/menu-de-carpaccio-de-calabacin-y-pollo-crujiente-al-horno/"
+aliases:
+  - "/posts/menu-de-carpaccio-de-calabacin-y-pollo-crujiente-al-horno/"
 description: "Con este menú aportamos a nuestro organismo 3 de los grupos básicos que deben formar parte de nuestra dieta a diario."
 categories:
   - "Alimentación"

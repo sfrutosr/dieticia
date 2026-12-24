@@ -3,6 +3,8 @@ title: "Por qué uso freidora de aire y que no haría con ella"
 date: 2025-03-06T10:43:40+01:00
 slug: "por-que-uso-freidora-de-aire-y-que-no-haria-con-ella"
 url: "/por-que-uso-freidora-de-aire-y-que-no-haria-con-ella/"
+aliases:
+  - "/posts/por-que-uso-freidora-de-aire-y-que-no-haria-con-ella/"
 description: "La freidora de aire no es otra cosa que un mini horno de convección, que cocina moviendo el aire caliente en su interior, al igual que el horno que tenemos…"
 categories:
   - "Alimentación"

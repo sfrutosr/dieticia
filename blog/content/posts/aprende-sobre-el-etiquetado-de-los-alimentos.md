@@ -3,6 +3,8 @@ title: "Aprende sobre el etiquetado de los alimentos"
 date: 2021-10-06T10:00:00+01:00
 slug: "aprende-sobre-el-etiquetado-de-los-alimentos"
 url: "/aprende-sobre-el-etiquetado-de-los-alimentos/"
+aliases:
+  - "/posts/aprende-sobre-el-etiquetado-de-los-alimentos/"
 description: "Las estanterías de los supermercados están cada vez más llenas de nuevos productos. Cuando vamos a hacer la compra encontramos tantas opciones para elegir…"
 categories:
   - "Etiquetado de los alimentos"

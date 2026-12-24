@@ -3,6 +3,8 @@ title: "Intolerancia a la lactosa"
 date: 2020-09-30T10:00:00+01:00
 slug: "intolerancia-a-la-lactosa"
 url: "/intolerancia-a-la-lactosa/"
+aliases:
+  - "/posts/intolerancia-a-la-lactosa/"
 description: "La intolerancia a la lactosa es un trastorno digestivo que debe estudiarse y tratarse de forma individualizada. Es importante, que, bajo la sospecha de…"
 categories:
   - "Intolerancias"

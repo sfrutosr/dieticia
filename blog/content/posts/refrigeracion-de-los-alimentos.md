@@ -3,6 +3,8 @@ title: "Refrigeración de los alimentos"
 date: 2021-05-12T10:00:00+01:00
 slug: "refrigeracion-de-los-alimentos"
 url: "/refrigeracion-de-los-alimentos/"
+aliases:
+  - "/posts/refrigeracion-de-los-alimentos/"
 description: "Está claro que hay muchos alimentos que pueden almacenarse fuera del frigorífico, pero otros, más perecederos, necesitan del frío para su conservación. Este…"
 categories:
   - "Conservación de alimentos"

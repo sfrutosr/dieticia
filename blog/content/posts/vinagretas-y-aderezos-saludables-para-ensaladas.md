@@ -3,6 +3,8 @@ title: "Vinagretas  y aderezos saludables para ensaladas"
 date: 2021-06-16T10:00:00+01:00
 slug: "vinagretas-y-aderezos-saludables-para-ensaladas"
 url: "/vinagretas-y-aderezos-saludables-para-ensaladas/"
+aliases:
+  - "/posts/vinagretas-y-aderezos-saludables-para-ensaladas/"
 description: "Casi sin darnos cuenta, cuando llega el calor cambiamos nuestra alimentación. No apetecen las sopas y tampoco comer tantos platos calientes. Es la época en…"
 categories:
   - "Recetas"

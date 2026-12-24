@@ -3,6 +3,8 @@ title: "Alimentos, mitos y verdades (II)"
 date: 2020-11-04T10:00:00+01:00
 slug: "alimentos-mitos-y-verdades-ii"
 url: "/alimentos-mitos-y-verdades-ii/"
+aliases:
+  - "/posts/alimentos-mitos-y-verdades-ii/"
 description: "En muchas ocasiones nos planteamos preguntas sobre los alimentos que nunca se resuelven. En otras, nos cuentan cosas como si fuesen verdad, que realmente no…"
 categories:
   - "Alimentación"

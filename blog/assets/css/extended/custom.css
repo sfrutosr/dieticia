@@ -730,6 +730,33 @@ button#theme-toggle.theme-toggle:hover {
   text-underline-offset: 4px;
 }
 
+.footer.dieticia-footer a.dieticia-footer-rss {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--secondary);
+  font-weight: 600;
+  border-bottom: none;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer.dieticia-footer a.dieticia-footer-rss:hover {
+  color: var(--dieticia-green-ink);
+  border-bottom: none;
+}
+
+.footer.dieticia-footer a.dieticia-footer-rss svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
 .dieticia-copy-url-btn {
   display: inline-flex;
   align-items: center;
