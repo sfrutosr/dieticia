@@ -1,0 +1,19 @@
+# Leticia Medialdea · dieticia.com
+
+> Dietista-Nutricionista colegiada, graduada en Nutrición Humana y Dietética (UB) y con posgrado en Patologías Alimentarias (UCA). Divulgación, nutrición, seguridad alimentaria (APPCC) y realidad de las cocinas colectivas.
+
+## Secciones principales
+
+- [Portada (dieticia.com)](https://dieticia.com/): Perfil profesional, enfoque y acceso a los últimos artículos.
+- [Blog de Dieticia](https://dieticia.com/blog/): Artículos sobre nutrición, seguridad alimentaria, etiquetado y colectividades.
+- [Feed RSS](https://dieticia.com/blog/index.xml): Suscripción RSS del blog.
+
+## Perfiles oficiales
+
+- [Instagram (@dieticiaonline)](https://www.instagram.com/dieticiaonline/)
+- [LinkedIn (Leticia Medialdea)](https://www.linkedin.com/in/leticiamedialdea/)
+- [X (@dieticiaonline)](https://x.com/dieticiaonline)
+
+## Arquitectura técnica
+
+- Sitio estático construido con HTML/CSS puro en la portada y Hugo + PaperMod en `/blog/`, alojado en GitHub Pages, con 0 cookies y 0 rastreadores.

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, follow">
+  <meta name="color-scheme" id="colorSchemeMeta" content="only light">
+  <meta name="darkreader-lock">
+  <meta name="theme-color" id="themeColorMeta" content="#FAFAF7">
+  <title>Página no encontrada (404) · dieticia.com</title>
+  <meta name="description" content="La página que buscas no está aquí. Puedes volver al inicio de dieticia.com o explorar los artículos del blog.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+
+  <!-- Google Fonts: Fraunces + DM Sans (coherencia con portada y blog) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: only light;
+      --bg-main: #FAFAF7;
+      --bg-header: rgba(250, 250, 247, 0.96);
+      --surface-card: #FFFFFF;
+      --surface-subtle: #F3F2EE;
+
+      --ink-primary: #1F2328;
+      --ink-secondary: #57606A;
+      --ink-muted: #636C76;
+
+      --accent-dark: #2C302E;
+      --accent-dark-hover: #3A403D;
+      --accent-dark-ink: #FFFFFF;
+
+      --green-touch: #6E9440;
+      --green-touch-ink: #4F6E2A;
+
+      --border-soft: #E5E3DC;
+      --border-hover: #CFCBC0;
+      --shadow-soft: 0 8px 26px rgba(31, 35, 40, 0.04);
+      --btn-shadow: 0 6px 18px rgba(44, 48, 46, 0.14);
+      --btn-shadow-hover: 0 10px 24px rgba(44, 48, 46, 0.20);
+
+      --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+      --radius-card: 26px;
+      --radius-pill: 999px;
+      --max-width: 1080px;
+    }
+
+    body.dark-theme {
+      color-scheme: dark;
+      --bg-main: #161716;
+      --bg-header: rgba(22, 23, 22, 0.96);
+      --surface-card: #1F211F;
+      --surface-subtle: #262926;
+
+      --ink-primary: #F2F1ED;
+      --ink-secondary: #A8A7A1;
+      --ink-muted: #989791;
+
+      --accent-dark: #F2F1ED;
+      --accent-dark-hover: #E3E1DA;
+      --accent-dark-ink: #161716;
+
+      --green-touch: #84AD52;
+      --green-touch-ink: #9BC26B;
+
+      --border-soft: #2E312E;
+      --border-hover: #424742;
+      --shadow-soft: 0 10px 28px rgba(0, 0, 0, 0.22);
+      --btn-shadow: 0 6px 18px rgba(0, 0, 0, 0.26);
+      --btn-shadow-hover: 0 10px 24px rgba(0, 0, 0, 0.36);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: var(--font-sans);
+      background-color: var(--bg-main);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.28s ease, color 0.28s ease;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--green-touch);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Cabecera */
+    .site-header {
+      background-color: var(--bg-header);
+      border-bottom: 1px solid var(--border-soft);
+      transition: background-color 0.28s ease, border-color 0.28s ease;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand-logo-img {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-logo-light {
+      display: block;
+    }
+
+    .brand-logo-dark {
+      display: none;
+    }
+
+    body.dark-theme .brand-logo-light {
+      display: none;
+    }
+
+    body.dark-theme .brand-logo-dark {
+      display: block;
+    }
+
+    .brand-fallback {
+      display: none;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .brand.is-fallback .brand-logo-light,
+    .brand.is-fallback .brand-logo-dark {
+      display: none;
+    }
+
+    .brand.is-fallback .brand-fallback {
+      display: inline-flex;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--green-touch);
+      flex-shrink: 0;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .nav-link-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-link-blog:hover {
+      border-color: var(--green-touch);
+      color: var(--green-touch-ink);
+    }
+
+    .nav-blog-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--green-touch);
+      flex-shrink: 0;
+    }
+
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border-soft);
+      background-color: var(--surface-card);
+      color: var(--ink-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .theme-toggle:hover {
+      background-color: var(--surface-subtle);
+      border-color: var(--border-hover);
+      color: var(--ink-primary);
+      transform: translateY(-1px);
+    }
+
+    .theme-toggle svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Bloque central 404 */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 64px 0 80px;
+    }
+
+    .not-found-card {
+      position: relative;
+      overflow: hidden;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 52px 46px;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      text-align: center;
+      transition: background-color 0.28s ease, border-color 0.28s ease;
+    }
+
+    @media (hover: hover) {
+      .not-found-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: radial-gradient(320px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(110, 148, 64, 0.14), transparent 55%);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease;
+        z-index: 0;
+      }
+
+      body.dark-theme .not-found-card:hover::before {
+        opacity: 1;
+      }
+
+      .not-found-card > * {
+        position: relative;
+        z-index: 1;
+      }
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 15px;
+      border-radius: var(--radius-pill);
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      color: var(--ink-secondary);
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .status-pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--green-touch);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.95rem, 4.4vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      color: var(--ink-primary);
+      margin-bottom: 16px;
+    }
+
+    .lead {
+      font-size: 1.04rem;
+      color: var(--ink-secondary);
+      max-width: 48ch;
+      margin: 0 auto 32px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: var(--radius-pill);
+      font-size: 0.96rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-dark);
+      color: var(--accent-dark-ink);
+      border: 1px solid transparent;
+      box-shadow: var(--btn-shadow);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-dark-hover);
+      transform: translateY(-1px);
+      box-shadow: var(--btn-shadow-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface-card);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-soft);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-subtle);
+      border-color: var(--green-touch);
+      color: var(--green-touch-ink);
+      transform: translateY(-1px);
+    }
+
+    /* Pie de página */
+    .site-footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 24px 0 30px;
+      background-color: var(--bg-main);
+      transition: background-color 0.28s ease, border-color 0.28s ease;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-brand {
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--green-touch-ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (max-width: 640px) {
+      .nav-inner {
+        min-height: 68px;
+      }
+      .brand-logo-img {
+        height: 38px;
+      }
+      main {
+        padding: 40px 0 56px;
+      }
+      .not-found-card {
+        padding: 36px 24px;
+      }
+      .actions {
+        flex-direction: column;
+      }
+      .btn-primary,
+      .btn-secondary {
+        width: 100%;
+      }
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <script>(function(){try{if(localStorage.getItem('dieticia-theme-v2')==='dark'){document.body.classList.add('dark-theme');}else{localStorage.removeItem('pref-theme');}}catch(e){}})();</script>
+
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="brand" id="navBrand" href="/" aria-label="Dieticia, inicio">
+        <img class="brand-logo-img brand-logo-light" id="navLogoLight" src="/logo.png" alt="Dieticia" width="67" height="44" decoding="async">
+        <img class="brand-logo-img brand-logo-dark" id="navLogoDark" src="/logo-dark.png" alt="Dieticia" width="67" height="44" decoding="async">
+        <span class="brand-fallback" aria-hidden="true">
+          <span class="brand-dot"></span>
+          <span class="brand-wordmark">Dieticia</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <a class="nav-link-blog" href="/blog/">
+          <span class="nav-blog-dot" aria-hidden="true"></span>
+          <span>Blog</span>
+        </a>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false">
+          <svg id="themeIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="not-found-card" aria-labelledby="not-found-title">
+        <div class="status-pill">
+          <span class="status-pill-dot" aria-hidden="true"></span>
+          <span>Error 404</span>
+        </div>
+        <h1 id="not-found-title">Vaya, esta página no está aquí</h1>
+        <p class="lead">Es posible que el enlace sea antiguo, haya cambiado de dirección o que el contenido que buscas se encuentre ahora en el blog.</p>
+        <div class="actions">
+          <a class="btn-primary" href="/">Volver al inicio</a>
+          <a class="btn-secondary" href="/blog/">Ir al blog →</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">© 2026 dieticia.com · Leticia Medialdea</span>
+      <span class="footer-links">
+        <span>HTML/CSS puro · 0 cookies · 0 trackers</span>
+        <span aria-hidden="true">·</span>
+        <a href="/blog/">Blog</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    const themeColorMeta = document.getElementById('themeColorMeta');
+    const colorSchemeMeta = document.getElementById('colorSchemeMeta');
+
+    const moonMarkup = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+    const sunMarkup = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>';
+
+    const THEME_KEY = 'dieticia-theme-v2';
+
+    function applyTheme(theme) {
+      const isDark = theme === 'dark';
+      document.body.classList.toggle('dark-theme', isDark);
+      themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      themeIcon.innerHTML = isDark ? sunMarkup : moonMarkup;
+      if (themeColorMeta) themeColorMeta.content = isDark ? '#161716' : '#FAFAF7';
+      if (colorSchemeMeta) colorSchemeMeta.content = isDark ? 'dark' : 'only light';
+    }
+
+    function getSavedTheme() {
+      try {
+        return localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light';
+      } catch {
+        return document.body.classList.contains('dark-theme') ? 'dark' : 'light';
+      }
+    }
+
+    applyTheme(getSavedTheme());
+
+    themeToggle.addEventListener('click', () => {
+      const nextTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
+      try {
+        localStorage.setItem(THEME_KEY, nextTheme);
+        localStorage.setItem('pref-theme', nextTheme);
+      } catch {}
+      applyTheme(nextTheme);
+    });
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === THEME_KEY) {
+        applyTheme(e.newValue === 'dark' ? 'dark' : 'light');
+      }
+    });
+
+    window.addEventListener('pageshow', () => {
+      applyTheme(getSavedTheme());
+    });
+
+    const navLogoLight = document.getElementById('navLogoLight');
+    const navBrand = document.getElementById('navBrand');
+    if (navLogoLight && navBrand) {
+      const fallbackLogo = () => navBrand.classList.add('is-fallback');
+      if (navLogoLight.complete && navLogoLight.naturalWidth === 0) fallbackLogo();
+      else navLogoLight.addEventListener('error', fallbackLogo, { once: true });
+    }
+
+    if (window.matchMedia('(hover: hover)').matches) {
+      const card = document.querySelector('.not-found-card');
+      if (card) {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        });
+      }
+    }
+  </script>
+</body>
+</html>
