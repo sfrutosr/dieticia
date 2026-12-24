@@ -41,6 +41,7 @@ jobs:
         run: |
           RAW_BASE_URL="${{ steps.pages.outputs.base_url }}"
           HTTPS_BASE_URL="${RAW_BASE_URL/http:\/\//https://}"
+          HTTPS_BASE_URL="${HTTPS_BASE_URL%/}"
           BLOG_BASE_URL="${HTTPS_BASE_URL}/blog/"
           echo "Building Hugo with baseURL=$BLOG_BASE_URL"
           hugo --source blog --destination public --baseURL "$BLOG_BASE_URL" --minify --gc
