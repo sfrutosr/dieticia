@@ -1,0 +1,18 @@
+{{- $index := slice -}}
+{{- range (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
+  {{- if not .Params.searchHidden -}}
+    {{- $summary := .Description | default (.Summary | plainify | htmlUnescape) -}}
+    {{- $cats := .Params.categories | default (slice) -}}
+    {{- $entry := dict
+      "title" .Title
+      "date" (.Date.Format "2006-01-02T15:04:05Z07:00")
+      "url" .RelPermalink
+      "permalink" .RelPermalink
+      "summary" ($summary | strings.TrimSpace)
+      "categories" $cats
+      "content" (.Plain | htmlUnescape)
+    -}}
+    {{- $index = $index | append $entry -}}
+  {{- end -}}
+{{- end -}}
+{{- $index | jsonify -}}

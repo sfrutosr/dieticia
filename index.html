@@ -20,7 +20,9 @@
   <meta property="og:url" content="https://dieticia.com/">
   <meta property="og:title" content="Leticia Medialdea · Dieticia — Nutrición, Seguridad Alimentaria y Blog">
   <meta property="og:description" content="Más de veinte años conviviendo con la nutrición, la seguridad alimentaria y la realidad de las cocinas colectivas. Divulgación clara y artículos en el blog de Dieticia.">
-  <meta property="og:image" content="https://dieticia.com/logo.jpg">
+  <meta property="og:image" content="https://dieticia.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <!-- X (Twitter) -->
   <meta name="twitter:card" content="summary_large_image">
@@ -28,7 +30,7 @@
   <meta name="twitter:creator" content="@dieticiaonline">
   <meta name="twitter:title" content="Leticia Medialdea · Dieticia — Nutrición, Seguridad Alimentaria y Blog">
   <meta name="twitter:description" content="Más de veinte años conviviendo con la nutrición, la seguridad alimentaria y la realidad de las cocinas colectivas. Divulgación clara y artículos en el blog de Dieticia.">
-  <meta name="twitter:image" content="https://dieticia.com/logo.jpg">
+  <meta name="twitter:image" content="https://dieticia.com/og-image.png">
 
   <!-- Google Fonts: Fraunces (títulos editoriales) + DM Sans (cuerpo limpio) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -637,6 +639,118 @@
       stroke-linejoin: round;
     }
 
+    /* Últimos 3 artículos del blog */
+    .latest-posts {
+      margin-top: 18px;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      padding: 24px 30px 10px;
+      box-shadow: var(--shadow-soft);
+      transition: background-color 0.28s ease, border-color 0.28s ease;
+    }
+
+    .latest-posts-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .latest-posts-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .latest-posts-all {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .latest-posts-all:hover {
+      color: var(--green-touch-ink);
+    }
+
+    .latest-posts-list {
+      list-style: none;
+    }
+
+    .latest-post-row {
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .latest-post-row:last-child {
+      border-bottom: none;
+    }
+
+    .latest-post-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 24px;
+      padding: 16px 0;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .latest-post-title {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 600;
+      line-height: 1.32;
+      color: var(--ink-primary);
+      transition: color 0.2s ease;
+    }
+
+    .latest-post-link:hover .latest-post-title {
+      color: var(--green-touch-ink);
+    }
+
+    .latest-post-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .latest-post-cat {
+      padding: 3px 11px;
+      border-radius: var(--radius-pill);
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      color: var(--ink-secondary);
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .latest-post-date {
+      white-space: nowrap;
+    }
+
+    .latest-post-arrow {
+      color: var(--ink-muted);
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .latest-post-link:hover .latest-post-arrow {
+      transform: translateX(3px);
+      color: var(--green-touch-ink);
+    }
+
     /* Sección Lo que me define (#enfoque) */
     .define-section {
       padding: 16px 0 84px;
@@ -975,6 +1089,7 @@
     /* Iluminación direccional sutil en tarjetas (solo en modo oscuro) */
     @media (hover: hover) {
       .blog-banner,
+      .latest-posts,
       .define-card,
       .quality-card {
         position: relative;
@@ -982,6 +1097,7 @@
       }
 
       .blog-banner::before,
+      .latest-posts::before,
       .define-card::before,
       .quality-card::before {
         content: "";
@@ -996,12 +1112,14 @@
       }
 
       body.dark-theme .blog-banner:hover::before,
+      body.dark-theme .latest-posts:hover::before,
       body.dark-theme .define-card:hover::before,
       body.dark-theme .quality-card:hover::before {
         opacity: 1;
       }
 
       .blog-banner > *,
+      .latest-posts > *,
       .define-card > *,
       .quality-card > * {
         position: relative;
@@ -1074,6 +1192,18 @@
       }
       .blog-section {
         padding: 6px 0 54px;
+      }
+      .latest-posts {
+        padding: 20px 20px 8px;
+      }
+      .latest-post-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 14px 0;
+      }
+      .latest-post-arrow {
+        display: none;
       }
       .define-section {
         padding: 10px 0 60px;
@@ -1226,6 +1356,14 @@
               <span>Mejores decisiones en la mesa</span>
             </div>
           </div>
+        </div>
+
+        <div class="latest-posts" id="latestPostsCard" hidden>
+          <div class="latest-posts-header">
+            <span class="latest-posts-label">Últimos artículos</span>
+            <a class="latest-posts-all" href="./blog/">Ver todos →</a>
+          </div>
+          <ul class="latest-posts-list" id="latestPostsList"></ul>
         </div>
       </div>
     </section>
@@ -1555,7 +1693,7 @@
 
     // Efecto spotlight sutil que sigue al cursor en tarjetas (visible solo en modo oscuro)
     if (window.matchMedia('(hover: hover)').matches) {
-      document.querySelectorAll('.blog-banner, .define-card, .quality-card').forEach((card) => {
+      document.querySelectorAll('.blog-banner, .latest-posts, .define-card, .quality-card').forEach((card) => {
         card.addEventListener('mousemove', (e) => {
           const rect = card.getBoundingClientRect();
           card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
@@ -1563,6 +1701,88 @@
         });
       });
     }
+
+    // Cargar automáticamente los 3 últimos artículos desde ./blog/index.json
+    (function loadLatestPosts() {
+      const card = document.getElementById('latestPostsCard');
+      const list = document.getElementById('latestPostsList');
+      if (!card || !list || typeof fetch !== 'function') return;
+
+      const formatSpanishDate = (iso) => {
+        if (!iso) return '';
+        const d = new Date(iso);
+        if (Number.isNaN(d.getTime())) return '';
+        try {
+          return new Intl.DateTimeFormat('es-ES', {
+            day: 'numeric',
+            month: 'short',
+            year: 'numeric'
+          }).format(d).replace(/\.$/, '');
+        } catch {
+          return iso.slice(0, 10);
+        }
+      };
+
+      fetch('./blog/index.json')
+        .then((res) => (res.ok ? res.json() : Promise.reject()))
+        .then((items) => {
+          if (!Array.isArray(items) || items.length === 0) return;
+          const recent = items
+            .filter((item) => item && item.title && (item.url || item.permalink))
+            .slice(0, 3);
+          if (recent.length === 0) return;
+
+          const frag = document.createDocumentFragment();
+          recent.forEach((post) => {
+            const li = document.createElement('li');
+            li.className = 'latest-post-row';
+
+            const a = document.createElement('a');
+            a.className = 'latest-post-link';
+            a.href = post.url || post.permalink;
+
+            const title = document.createElement('span');
+            title.className = 'latest-post-title';
+            title.textContent = post.title;
+
+            const meta = document.createElement('span');
+            meta.className = 'latest-post-meta';
+
+            if (Array.isArray(post.categories) && post.categories.length > 0 && post.categories[0]) {
+              const cat = document.createElement('span');
+              cat.className = 'latest-post-cat';
+              cat.textContent = post.categories[0];
+              meta.appendChild(cat);
+            }
+
+            const dateStr = formatSpanishDate(post.date);
+            if (dateStr) {
+              const time = document.createElement('time');
+              time.className = 'latest-post-date';
+              time.dateTime = post.date;
+              time.textContent = dateStr;
+              meta.appendChild(time);
+            }
+
+            const arrow = document.createElement('span');
+            arrow.className = 'latest-post-arrow';
+            arrow.setAttribute('aria-hidden', 'true');
+            arrow.textContent = '→';
+            meta.appendChild(arrow);
+
+            a.appendChild(title);
+            a.appendChild(meta);
+            li.appendChild(a);
+            frag.appendChild(li);
+          });
+
+          list.appendChild(frag);
+          card.hidden = false;
+        })
+        .catch(() => {
+          // Si no se puede cargar el índice JSON, el bloque permanece oculto sin errores
+        });
+    })();
   </script>
 </body>
 </html>

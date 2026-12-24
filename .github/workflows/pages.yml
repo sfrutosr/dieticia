@@ -51,7 +51,7 @@ jobs:
           mkdir -p _site/blog
           cp -r blog/public/. _site/blog/
           cp index.html _site/
-          for asset in leticia.jpg logo.png logo-dark.png logo.jpg favicon.png CNAME; do
+          for asset in leticia.jpg logo.png logo-dark.png logo.jpg favicon.png og-image.png CNAME; do
             if [ -f "$asset" ]; then
               cp "$asset" _site/
             fi

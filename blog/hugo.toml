@@ -39,7 +39,7 @@ copyright = "© 2026 dieticia.com · Leticia Medialdea"
   ShowRssButtonInSectionTermList = true
   disableSpecial1stPost = true
   comments = true
-  images = ["https://dieticia.com/logo.jpg"]
+  images = ["https://dieticia.com/og-image.png"]
 
   [params.label]
     text = "Blog de Dieticia"
