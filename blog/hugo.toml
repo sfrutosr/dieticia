@@ -41,6 +41,9 @@ copyright = "© 2026 dieticia.com · Leticia Medialdea"
   comments = true
   images = ["https://dieticia.com/og-image.png"]
 
+  [params.social]
+    twitter = "@dieticiaonline"
+
   [params.label]
     text = "Blog de Dieticia"
 

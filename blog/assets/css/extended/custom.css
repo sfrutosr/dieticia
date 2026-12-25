@@ -796,6 +796,21 @@ button#theme-toggle.theme-toggle:hover {
   border-bottom: none;
 }
 
+.footer.dieticia-footer a.dieticia-footer-legal {
+  color: var(--secondary);
+  font-weight: 500;
+  border-bottom: none;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer.dieticia-footer a.dieticia-footer-legal:hover {
+  color: var(--dieticia-green-ink);
+  border-bottom: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .footer.dieticia-footer a.dieticia-footer-rss svg {
   width: 14px;
   height: 14px;

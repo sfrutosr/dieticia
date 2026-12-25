@@ -52,6 +52,9 @@ jobs:
           mkdir -p _site/blog
           cp -r blog/public/. _site/blog/
           cp index.html _site/
+          if [ -d "legal" ]; then
+            cp -r legal _site/legal
+          fi
           for asset in 404.html llms.txt leticia.jpg logo.png logo-dark.png logo.jpg favicon.png og-image.png robots.txt sitemap.xml CNAME; do
             if [ -f "$asset" ]; then
               cp "$asset" _site/
@@ -59,13 +62,14 @@ jobs:
           done
           touch _site/.nojekyll
           test -f _site/index.html
+          test -f _site/legal/index.html
           test -f _site/404.html
           test -f _site/llms.txt
           test -f _site/robots.txt
           test -f _site/sitemap.xml
           test -f _site/og-image.png
           test -f _site/blog/index.html
-          echo "Verified _site root files and _site/blog/index.html exist"
+          echo "Verified _site root files, _site/legal/index.html, and _site/blog/index.html exist"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
